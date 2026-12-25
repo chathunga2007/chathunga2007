@@ -1,56 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="350">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="360">
   <defs>
-    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#090f20"/>
+      <stop offset="100%" stop-color="#070a17"/>
     </linearGradient>
-    <clipPath id="termClip">
-      <rect width="600" height="350" rx="14"/>
+    <radialGradient id="tOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#94a3b8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="tHeaderGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="tRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="35%" stop-color="#00d4ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="tSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="tClip">
+      <rect width="600" height="360" rx="18"/>
     </clipPath>
   </defs>
 
   <style>
-    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 14.5px; }
+    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 13.5px; }
     .b { font-weight: 700; }
     .blink { animation: cur 1s steps(2, start) infinite; }
     .pulse { animation: glowDot 2.2s ease-in-out infinite; }
+    .sheen { animation: sweep 8s ease-in-out infinite; }
     @keyframes cur { to { visibility: hidden; } }
     @keyframes glowDot {
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
+    @keyframes sweep {
+      0% { transform: translateX(-650px); }
+      45%, 100% { transform: translateX(650px); }
+    }
   </style>
 
-  <g clip-path="url(#termClip)">
-    <rect width="600" height="350" fill="#0b101b"/>
-    <!-- Title bar -->
-    <rect width="600" height="38" fill="#111827"/>
-    <circle cx="22" cy="19" r="6" fill="#ef4444"/>
-    <circle cx="42" cy="19" r="6" fill="#f59e0b"/>
-    <circle cx="62" cy="19" r="6" fill="#22c55e"/>
-    <text x="300" y="24" text-anchor="middle" fill="#cbd5e1" font-size="13" class="m">chathunga@ijse-dev: ~/profile</text>
-    <circle class="pulse" cx="534" cy="19" r="4.5" fill="#22c55e"/>
-    <text x="546" y="24" fill="#4ade80" font-size="12" font-weight="700" class="m">LIVE</text>
+  <g clip-path="url(#tClip)">
+    <rect width="600" height="360" fill="url(#tBg)"/>
+
+    <!-- Aurora Glows behind Frosted Glass -->
+    <g filter="url(#tBlur)">
+      <circle cx="110" cy="70" r="145" fill="url(#tOrb1)"/>
+      <circle cx="495" cy="290" r="165" fill="url(#tOrb2)"/>
+    </g>
+
+    <!-- Frosted Glass Window -->
+    <rect x="10" y="10" width="580" height="340" rx="15" fill="url(#tGlass)" stroke="url(#tRim)" stroke-width="1.4"/>
+    <!-- Specular Top Glass Edge -->
+    <line x1="26" y1="11" x2="574" y2="11" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Glass Title Bar -->
+    <path d="M 10 25 Q 10 10 25 10 L 575 10 Q 590 10 590 25 L 590 48 L 10 48 Z" fill="url(#tHeaderGlass)"/>
+    <line x1="10" y1="48" x2="590" y2="48" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+    <circle cx="30" cy="29" r="5.5" fill="#ef4444" fill-opacity="0.9"/>
+    <circle cx="50" cy="29" r="5.5" fill="#f59e0b" fill-opacity="0.9"/>
+    <circle cx="70" cy="29" r="5.5" fill="#22c55e" fill-opacity="0.9"/>
+    <text x="300" y="33" text-anchor="middle" fill="#e2e8f0" font-size="12.5" class="m">chathunga@ijse-glass: ~/identity</text>
+
+    <!-- Live Glass Pill -->
+    <rect x="514" y="19" width="62" height="20" rx="10" fill="#22c55e" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="pulse" cx="526" cy="29" r="3.5" fill="#4ade80"/>
+    <text x="535" y="33" fill="#86efac" font-size="11" font-weight="700" class="m">LIVE</text>
 
     <!-- Command 1 -->
-    <text x="20" y="68" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#f1f5f9">cat developer.json</tspan></text>
-    <text x="20" y="94" class="m" fill="#64748b">{</text>
-    <text x="34" y="118" class="m"><tspan fill="#7dd3fc">"name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Chathunga Bimsara (Chathuwa)"</tspan><tspan fill="#94a3b8">,</tspan></text>
-    <text x="34" y="142" class="m"><tspan fill="#7dd3fc">"location"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Galle, Sri Lanka 🇱🇰"</tspan><tspan fill="#94a3b8">,</tspan></text>
-    <text x="34" y="166" class="m"><tspan fill="#7dd3fc">"institute"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"IJSE — Software Engineering"</tspan><tspan fill="#94a3b8">,</tspan></text>
-    <text x="34" y="190" class="m"><tspan fill="#7dd3fc">"stack"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#4ade80">"Spring Boot"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"React 19"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"Expo"</tspan><tspan fill="#94a3b8">],</tspan></text>
-    <text x="34" y="214" class="m"><tspan fill="#7dd3fc">"builds"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c084fc">"Full-Stack"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"Desktop"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"AI"</tspan><tspan fill="#94a3b8">],</tspan></text>
-    <text x="34" y="238" class="m"><tspan fill="#7dd3fc">"impact"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#38bdf8">"68+ Repos • 138+ Stars • Medium"</tspan></text>
-    <text x="20" y="262" class="m" fill="#64748b">}</text>
+    <text x="26" y="76" class="m"><tspan fill="#4ade80" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#f8fafc">cat developer.json</tspan></text>
+    <text x="26" y="100" class="m" fill="#94a3b8">{</text>
+    <text x="42" y="124" class="m"><tspan fill="#7dd3fc">"name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Chathunga Bimsara (Chathuwa)"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="42" y="148" class="m"><tspan fill="#7dd3fc">"location"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Galle, Sri Lanka 🇱🇰"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="42" y="172" class="m"><tspan fill="#7dd3fc">"institute"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"IJSE — Software Engineering"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="42" y="196" class="m"><tspan fill="#7dd3fc">"stack"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#4ade80">"Spring Boot 4"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"React 19"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"Expo"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="42" y="220" class="m"><tspan fill="#7dd3fc">"domains"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c084fc">"Distributed Web"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"Desktop"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"AI"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="42" y="244" class="m"><tspan fill="#7dd3fc">"impact"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#38bdf8">"68+ Repos • 138+ Stars • Medium"</tspan></text>
+    <text x="26" y="268" class="m" fill="#94a3b8">}</text>
 
     <!-- Command 2 -->
-    <text x="20" y="294" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#f1f5f9">echo $MOTTO</tspan></text>
-    <text x="20" y="318" class="m" fill="#00d4ff">"Code • Create • Inspire • Ship Real Software 🚀"</text>
+    <text x="26" y="298" class="m"><tspan fill="#4ade80" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#f8fafc">echo $MISSION</tspan></text>
+    <text x="26" y="320" class="m" fill="#38bdf8">"Architect Real-Time, AI-Ready &amp; Offline-First Systems"</text>
 
     <!-- Cursor -->
-    <text x="20" y="340" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan></text>
-    <rect class="blink" x="58" y="326" width="10" height="16" fill="#00d4ff"/>
+    <text x="26" y="342" class="m"><tspan fill="#4ade80" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan></text>
+    <rect class="blink" x="62" y="329" width="9" height="15" rx="1.5" fill="#00d4ff"/>
 
-    <rect x="1" y="1" width="598" height="348" rx="13" fill="none" stroke="url(#termBorder)" stroke-width="1.6"/>
+    <!-- Animated Diagonal Glass Sheen -->
+    <polygon class="sheen" points="-120,0 40,0 -180,360 -340,360" fill="url(#tSheen)"/>
   </g>
 </svg>
