@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" height="24">
+  <defs>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .runner {
+      animation: slide 4.5s ease-in-out infinite;
+    }
+    @keyframes slide {
+      0% { transform: translateX(-260px); }
+      50% { transform: translateX(1180px); }
+      100% { transform: translateX(-260px); }
+    }
+  </style>
+  <rect x="0" y="11" width="1200" height="2" fill="url(#track)"/>
+  <rect class="runner" x="0" y="10" width="280" height="4" rx="2" fill="url(#beam)"/>
+  <circle cx="600" cy="12" r="4" fill="#00d4ff"/>
+  <circle cx="584" cy="12" r="2" fill="#a855f7"/>
+  <circle cx="616" cy="12" r="2" fill="#a855f7"/>
+</svg>
