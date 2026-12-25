@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30&height=220&section=header&text=Chathunga%20Bimsara&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20•%20Aspiring%20Software%20Engineer%20•%20Content%20Creator%20•%20Social%20Worker&descSize=16&descAlignY=55&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30&height=220&section=header&text=Chathunga%20Bimsara&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Mobile%20%26%20Desktop%20Engineer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Content%20Creator&descSize=15&descAlignY=55&descAlign=50"/>
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=800&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=55&lines=%F0%9F%91%8B+Hey+There!+I'm+Chathunga+%F0%9F%87%B1%F0%9F%87%B0;%F0%9F%92%BB+Turning+Ideas+into+Code...;%F0%9F%9A%80+Building+Tomorrow's+Tech+Today!;%E2%9C%A8+Code+%E2%80%A2+Create+%E2%80%A2+Inspire+%E2%80%A2+Repeat" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=55&lines=%F0%9F%91%8B+Hey+There!+I'm+Chathunga+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;%F0%9F%92%BB+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Python;%F0%9F%93%B1+Building+Full-Stack%2C+Mobile%2C+Desktop+%26+AI+Apps;%E2%9C%A8+Code+%E2%80%A2+Create+%E2%80%A2+Inspire+%E2%80%A2+Repeat" />
 </div>
 
 <br/>
@@ -12,8 +12,9 @@
 
 [![Followers](https://img.shields.io/github/followers/chathunga2007?label=%F0%9F%91%A5+Followers&style=for-the-badge&color=00d4ff&labelColor=0d1117)](https://github.com/chathunga2007?tab=followers)
 [![Stars](https://img.shields.io/github/stars/chathunga2007?label=%E2%AD%90+Stars&style=for-the-badge&color=00d4ff&labelColor=0d1117)](https://github.com/chathunga2007?tab=stars)
+[![Repositories](https://img.shields.io/badge/%F0%9F%93%A6_Public_Repos-68+-00d4ff?style=for-the-badge&labelColor=0d1117)](https://github.com/chathunga2007?tab=repositories)
 [![Profile Views](https://komarev.com/ghpvc/?username=chathunga2007&label=%F0%9F%91%81%EF%B8%8F+Profile+Views&color=00d4ff&style=for-the-badge&abbreviated=true)](https://github.com/chathunga2007)
-[![Location](https://img.shields.io/badge/%F0%9F%87%B1%F0%9F%87%B0_Location-Sri%20Lanka-00d4ff?style=for-the-badge&labelColor=0d1117)](https://github.com/chathunga2007)
+[![Location](https://img.shields.io/badge/%F0%9F%87%B1%F0%9F%87%B0_Location-Galle%2C%20Sri%20Lanka-00d4ff?style=for-the-badge&labelColor=0d1117)](https://github.com/chathunga2007)
 
 </div>
 
@@ -27,38 +28,39 @@
 
 <table align="center">
 <tr>
-<td valign="top" width="55%">
+<td valign="top" width="56%">
 
 ```yaml
 👨‍💻 Developer Profile:
-─────────────────────────────────────
+───────────────────────────────────────────
   Name       : Chathunga Bimsara
   Alias      : Chathuwa 😄
-  Location   : Sri Lanka 🇱🇰
-  Institute  : IJSE (Institute of 
-               Software Engineering)
-  Status     : Student & Developer
-  
-🎯 Currently Mastering:
-─────────────────────────────────────
-  Languages  : Java • Python • JS
-  Frontend   : HTML • CSS • React
-  Mobile     : Flutter • Dart
-  Backend    : Node.js • Spring Boot
+  Location   : Galle, Sri Lanka 🇱🇰
+  Institute  : IJSE (Institute of Software Engineering)
+  Role       : Undergraduate SE Student & Full-Stack Dev
+  Repos      : 68+ Public Repositories • 138+ GitHub Stars
+
+⚙️ Core Engineering Stack:
+───────────────────────────────────────────
+  Backend    : Java 21 • Spring Boot • Microservices • FastAPI • Express
+  Frontend   : React 19 • TypeScript • Tailwind CSS • Vite • Next-Gen UI
+  Mobile     : React Native • Expo SDK • NativeWind • Flutter
+  Desktop    : Python (PyQt6 / PySide6 / CustomTkinter) • JavaFX
+  AI & Data  : Google Gemini • Groq LLaMA • CrewAI • Pandas • Streamlit
+  Databases  : MySQL • MongoDB • Firebase Firestore • Supabase
 
 🌟 Passions:
-─────────────────────────────────────
-  💻 Full-Stack Development
-  📱 Mobile App Development
-  🎬 Content Creation
-  🤝 Social Work & Research
-  🎨 UI/UX Design
+───────────────────────────────────────────
+  💻 Full-Stack Web & Microservices Architecture
+  📱 Cross-Platform Mobile & Desktop Engineering
+  🤖 Multi-Agent AI Workflows & Automation Bots
+  🎬 Content Creation, UI/UX Design & Social Work
 
 💬 Motto: "Code • Create • Inspire"
 ```
 
 </td>
-<td valign="top" width="45%" align="center">
+<td valign="top" width="44%" align="center">
 
 <br/>
 
@@ -66,12 +68,16 @@
 
 <br/><br/>
 
-<a href="mailto:wggachathungabimsara2007@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email-00d4ff?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
+<a href="https://chathunga-bimsara-portfolio-web.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_Live_Portfolio-00d4ff?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
 </a>
 <br/><br/>
-<a href="https://chathunga-bimsara-portfolio-web.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-00d4ff?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
+<a href="mailto:wggachathungabimsara2007@gmail.com">
+  <img src="https://img.shields.io/badge/📧_Email_Me-00d4ff?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
+</a>
+<br/><br/>
+<a href="https://www.linkedin.com/in/chathunga-bimsara-02a728387/" target="_blank">
+  <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </td>
@@ -82,9 +88,9 @@
 
 <div align="center">
 
-| 🔭 Working On | 🌱 Learning | 👯 Looking To | 💬 Ask Me About |
+| 🔭 Currently Building | 🌱 Exploring | 👯 Open To | 💬 Ask Me About |
 |:---:|:---:|:---:|:---:|
-| Personal Projects & Portfolio | React & Spring Boot | Collaborate on Open Source | Web Dev & Mobile Apps |
+| Spring Cloud Microservices & Cross-Platform Mobile Apps | AI Agents (CrewAI / Gemini / Groq) & Real-Time Systems | Open-Source Collaboration & Freelance Full-Stack Work | Java / Spring Boot, React / TS, Expo, FastAPI & Desktop Apps |
 
 </div>
 
@@ -104,60 +110,70 @@
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white"/>
 </p>
 
-### 🌐 Frontend
+### 🌐 Frontend & UI
 
 <p>
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
 </p>
 
-### 🔧 Backend & Databases
+### 🔧 Backend, Microservices & Real-Time
 
 <p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+</p>
+
+### 📱 Mobile, Desktop & AI
+
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Qt_/_PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
+
+### 🗄️ Databases, Cloud & Tools
+
+<p>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### 📱 Mobile
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
-</p>
-
-### 🛠️ Dev Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20Audition-9999FF?style=for-the-badge&logo=Adobe%20Audition&logoColor=white"/>
 </p>
 
 </div>
@@ -167,14 +183,240 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
 <div align="center">
-  <h2>🏆 Certifications</h2>
+  <h2>🚀 Featured Flagship Projects</h2>
+  <p><sub>End-to-end production-grade systems spanning Full-Stack Web, Real-Time Telematics, Desktop Workstations & Multi-Agent AI</sub></p>
 </div>
- 
+
 <br/>
+
 <div align="center">
-### 🎖️ HackerRank Certified
- 
+<table>
+
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🎬 Nexura Cinemas Booking System</h3>
+<div align="center">
+  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Frontend" target="_blank">
+    <img src="https://img.shields.io/badge/Frontend-React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  </a>
+  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Backend" target="_blank">
+    <img src="https://img.shields.io/badge/Backend-Spring_Boot_4-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  </a>
+</div>
 <br/>
+<p align="center">
+  Luxury cinema management & real-time ticket booking platform with interactive curved seat selection, WebSocket STOMP live locking, snack pre-orders, QR admission passes, PayHere payments & Groq LLaMA 3.3 AI concierge.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSocket_STOMP-010101?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Groq_LLaMA_3.3-F55036?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</p>
+</td>
+
+<td width="50%" valign="top">
+<h3 align="center">⚡ AirBridge — Local AirDrop & Clipboard</h3>
+<div align="center">
+  <a href="https://github.com/chathunga2007/AirBridge-Cross-Platform-File-Sharing-and-Universal-Clipboard-App" target="_blank">
+    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/⭐_3_Stars-00d4ff?style=for-the-badge&labelColor=0d1117"/>
+</div>
+<br/>
+<p align="center">
+  Blazing-fast, zero-config local AirDrop alternative & bidirectional universal clipboard syncing Windows, iOS, and Android devices over LAN with a native desktop UI and packaged Windows installer.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Inno_Setup-0078D4?style=flat-square"/>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🎥 CBX Stream — Media Downloader</h3>
+<div align="center">
+  <a href="https://cbx-stream-social-media-downloder.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_Live_App-00d4ff?style=for-the-badge&labelColor=0d1117"/>
+  </a>
+  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Frontend" target="_blank">
+    <img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Backend" target="_blank">
+    <img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</div>
+<br/>
+<p align="center">
+  Next-gen glassmorphic universal social media downloader & 4K DASH streaming engine with studio MP3 transcoding, real-time WebSocket progress, automated PO Token bypass, Docker & Fly.io deployment.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/yt--dlp_&_FFmpeg-007808?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Fly.io-24175B?style=flat-square"/>
+</p>
+</td>
+
+<td width="50%" valign="top">
+<h3 align="center">🚀 Route Flow — GPS Order Tracker</h3>
+<div align="center">
+  <a href="https://route-flow-order-tracker-system.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_Live_Demo-00d4ff?style=for-the-badge&labelColor=0d1117"/>
+  </a>
+  <a href="https://github.com/chathunga2007/Route-Flow-Order-Tracker-System" target="_blank">
+    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</div>
+<br/>
+<p align="center">
+  Real-time order tracking & telematics platform featuring live GPS map telemetry, AI Voice Copilot, interactive 3D Driver Cockpit POV, and a Vendor Dispatch Hub backed by Cloud Firestore.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Leaflet_Maps-199900?style=flat-square&logo=leaflet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🤖 AI Code Review Agent</h3>
+<div align="center">
+  <a href="https://ai-code-review-agent-sjaeqjk9hrsikosd36hyo3.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_Live_App-00d4ff?style=for-the-badge&labelColor=0d1117"/>
+  </a>
+  <a href="https://github.com/chathunga2007/AI-Code-Review-Agent" target="_blank">
+    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</div>
+<br/>
+<p align="center">
+  Multi-agent AI code reviewer & automated technical documentation generator orchestrated with CrewAI, powered by Google Gemini 2.5 Flash and served via an interactive Streamlit web app.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CrewAI-FF5A5F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
+</td>
+
+<td width="50%" valign="top">
+<h3 align="center">✨ CVCraft — Offline ATS CV Studio</h3>
+<div align="center">
+  <a href="https://github.com/chathunga2007/CVCraft-CV-Genarator-App" target="_blank">
+    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Desktop_App-00d4ff?style=for-the-badge&labelColor=0d1117"/>
+</div>
+<br/>
+<p align="center">
+  High-precision, offline-first desktop workstation for crafting ATS-optimized resumes with 9 architectural templates, real-time live preview, crisp 300 DPI PDF exports, and zero-cloud privacy.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ReportLab_PDF-D32F2F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Offline_First-2ea44f?style=flat-square"/>
+</p>
+</td>
+</tr>
+
+</table>
+</div>
+
+<br/>
+
+<div align="center">
+  <h3>📱 Cross-Platform Mobile Apps (React Native & Expo)</h3>
+</div>
+
+<div align="center">
+
+| Project | Description | Tech Stack | Repo |
+|:---|:---|:---|:---:|
+| **📚 PrepTrack** | Exam & assignment tracker with real-time countdowns, interactive study checklists & cloud sync | `React Native` `Expo Router` `TypeScript` `NativeWind` `Firebase` | [View Repo](https://github.com/chathunga2007/ITS2127-PrepTrack-Exam-Assignment-Tracker-Mobile-App) |
+| **📈 Cloud Tasks & Finance** | Universal mobile suite with real-time Firestore tasks, portfolio analytics & live market news | `Expo SDK 58` `TypeScript` `Reanimated` `Firebase Auth` | [View Repo](https://github.com/chathunga2007/ITS2127-Advanced-Mobile-Application-Development-Class-Projects) |
+| **📸 Expo Camera App** | Mobile camera app with flash controls, zoom, composition grid & instant gallery saving | `Expo SDK 58` `expo-camera` `expo-media-library` `TypeScript` | [View Repo](https://github.com/chathunga2007/ITS2127-Camera-Mobile-App) |
+| **🧮 Sleek Calculator** | Cross-platform calculator featuring dynamic dark/light themes, history tape & BODMAS engine | `React Native` `Expo SDK 58` `NativeWind` `TypeScript` | [View Repo](https://github.com/chathunga2007/ITS2127-Simple-Calculator-Mobile-App) |
+
+</div>
+
+<br/>
+
+<div align="center">
+  <h3>🌐 Full-Stack Web Apps, Desktop Tools & Automation Bots</h3>
+</div>
+
+<div align="center">
+
+| Project | Highlights | Tech Stack | Links |
+|:---|:---|:---|:---:|
+| **🐾 Pet Care & Vet Clinic** | Appointment booking portal & AI-assisted veterinary clinic API | `React` `TypeScript` `Express` `MongoDB` `Gemini AI` | [Live](https://pet-care-and-vet-clinic.vercel.app) · [FE](https://github.com/chathunga2007/ITS2020-Pet-Care-and-Vet-Clinic-Appointment-System-Frontend) · [BE](https://github.com/chathunga2007/ITS2020-Pet-Care-and-Vet-Clinic-Appointment-System-Backend) |
+| **📰 RAD Article Portal** | Community publishing platform with JWT rotation, RBAC & cloud media | `React 19` `Express 5` `MongoDB` `Supabase` `Gemini AI` | [Live](https://rad-article-fe.vercel.app) · [FE](https://github.com/chathunga2007/ITS2020-RAD-Article-Frontend) · [BE](https://github.com/chathunga2007/ITS2020-RAD-Article-Backend) |
+| **⚡ Sky Pulse Weather** | Real-time meteorological dashboard, atmospheric radar & air quality | `React 19` `TypeScript` `Tailwind v4` `Open-Meteo` | [Live](https://sky-pulse-weather-app-lime.vercel.app) · [Repo](https://github.com/chathunga2007/Sky-Pulse-Weather-App) |
+| **🏋️‍♂️ Flex Gym System** | Full-stack gym management with Admin/Trainer/Receptionist/Member RBAC | `Java 21` `Spring Boot` `JWT` `MySQL` `jQuery` | [FE](https://github.com/chathunga2007/ITS1114-Flex-Gym-Web-App-2nd-Sem-Final-Project-Frontend) · [BE](https://github.com/chathunga2007/ITS1114-Flex-Gym-Web-App-2nd-Sem-Final-Project-Backend) |
+| **📚 Smart Library & E-Book** | Dark glassmorphism library system with rentals, inventory & fine workflows | `Java 21` `Spring Boot` `Spring Security` `MySQL` | [FE](https://github.com/chathunga2007/Smart-Library-Management-E-Book-Rental-System-Frontend) · [BE](https://github.com/chathunga2007/Smart-Library-Management-E-Book-Rental-System-Backend) |
+| **☕ Cafe Luxe Management** | SPA ordering, promo verification, table booking & Chart.js analytics | `Spring Boot` `Java 17` `JPA` `MySQL` `Chart.js` | [Live](https://chathunga2007.github.io/Cafe-Luex-Management-System-Front-End/) · [FE](https://github.com/chathunga2007/Cafe-Luex-Management-System-Front-End) · [BE](https://github.com/chathunga2007/Cafe-Luex-Management-System-Back-End) |
+| **🌕 Digital Vesak Thorana** | Interactive LED Thorana, Sasa Jataka story, custom card maker & audio | `HTML5` `CSS3` `JavaScript` | [Live](https://chathunga2007.github.io/Digital-Vesak-Thorana/) · [Repo](https://github.com/chathunga2007/Digital-Vesak-Thorana) |
+| **🎯 SocialDart Desktop** | Ad-free Windows desktop video downloader supporting 1000+ platforms | `Python` `CustomTkinter` | [Repo](https://github.com/chathunga2007/SocialDart-Video-Downloader-Desktop-App) |
+| **💬 Chathunga-Dev WA Bot** | Multi-device WhatsApp bot (4⭐, 9🍴) + [Web-Pair](https://github.com/chathunga2007/Web-Pair) MEGA session pairer | `Node.js` `Baileys` `AI Assistant` | [Bot](https://github.com/chathunga2007/Chathunga-Dev-WhatsApp-Bot) · [Pair](https://github.com/chathunga2007/Web-Pair) |
+| **🎮 Chathux Discord Bot** | Discord.js v14 bot with Gemini/OpenAI, economy, music & web dashboard | `Discord.js v14` `Node.js` `MySQL` `OpenAI` | [Repo](https://github.com/chathunga2007/Chathux-Discode-Bot) |
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>🏛️ Click to Explore More: Microservices, Enterprise Java, Socket Programming & Academic Projects (IJSE)</b></summary>
+<br/>
+
+- **🧩 Microservices Architecture Sample (`ITS2118`)** — Multi-service Java architecture featuring `api-gateway`, `config-server`, `discovery-server`, `order-service`, and `inventory-service` ([Repo](https://github.com/chathunga2007/ITS2118-Microservices-Architecture-Sample-Project))
+- **🛡️ Spring Security JWT & RBAC Baseline (`ITS1114`)** — Stateless JWT authentication & user management system ([Backend](https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Backend) · [Frontend](https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Frontend))
+- **📦 Enterprise CRUD Systems (`ITS1114`)** — Inventory Management ([BE](https://github.com/chathunga2007/ITS1114-Inventory-Managemenet-System-AAD-Task-03-Backend) · [FE](https://github.com/chathunga2007/ITS1114-Inventory-Managemenet-System-AAD-Task-03-Frontend)), School Management ([BE](https://github.com/chathunga2007/ITS1114-School-Management-System-AAD-Task-02-Backend) · [FE](https://github.com/chathunga2007/ITS1114-School-Management-System-AAD-Task-02-Frontend)), Order Management ([BE](https://github.com/chathunga2007/ITS1114-Order-Management-System-AAD-Task-01-Backend) · [FE](https://github.com/chathunga2007/ITS1114-Order-Management-System-AAD-Task-01-Frontend))
+- **🏥 Serenity Mental Health Therapy Center (`ITS1155`)** — Desktop management system built with Java & Hibernate ORM ([Repo](https://github.com/chathunga2007/ITS1155-ORM-Concept-CourseWork-With-Serenity-Mental-Health-Therapy-Center-System))
+- **🎟️ Cinema Ticket Booking Desktop App** — JavaFX & JDBC desktop POS/booking application ([Repo](https://github.com/chathunga2007/Cinema-Ticket-Booking-System))
+- **💬 Multi-Client Socket Chat Suite** — Java Socket Programming & JavaFX desktop chat with file sharing & emojis ([Simple Chat](https://github.com/chathunga2007/Simple-Chat-Application) · [Multi-Client](https://github.com/chathunga2007/ITS1140-Multi-Client-Chat-Application-System))
+- **🐍 Python for Data Science & AI (`ITS2122`)** — Jupyter Notebooks covering Pandas, web scraping with BeautifulSoup, REST APIs & OOP ([Repo](https://github.com/chathunga2007/ITS2122-Python-For-Data-Science-And-AI-Class-Code))
+- **🎮 Web Technologies Mini-Apps (`ITS1119`)** — Traffic Racer Car Game ([Play](https://chathunga2007.github.io/ITS1119-Web-Technologies-Exercise-12/)), MVC Web POS ([Live](https://chathunga2007.github.io/ITS1119-Web-Technologis-Exercise-07-Web-POS-System/)), Personal Portfolio ([Live](https://chathunga2007.github.io/ITS1119-Web-Technologis-Exercise-05-Portfolio-Website/))
+
+</details>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/chathunga2007?tab=repositories">
+    <img src="https://img.shields.io/badge/🗂️_Explore_All_68+_Repositories-00d4ff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white"/>
+  </a>
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+<div align="center">
+  <h2>🏆 Certifications & Achievements</h2>
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🎖️ HackerRank Certified
+
+<br/>
+
 <table>
 <tr>
 <td width="33%" align="center">
@@ -206,114 +448,19 @@
 </td>
 </tr>
 </table>
-</div>
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<div align="center">
-  <h2>🚀 Featured Projects</h2>
-</div>
 
 <br/>
 
-<div align="center">
-<table>
+### 🏅 GitHub Profile Achievements
 
-<tr>
-
-<td width="50%">
-<h3 align="center">🌐 Personal Portfolio Website</h3>
-<div align="center">
-  <a href="https://chathunga-bimsara-portfolio-web.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🔗_Live_Demo-00d4ff?style=for-the-badge&labelColor=0d1117" />
-  </a>
-  <a href="https://github.com/chathunga2007/Chathunga-Bimsara-Portfolio-Web" target="_blank">
-    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-<br/>
-<p align="center">
-  A fully responsive personal portfolio website showcasing my skills, projects, and achievements as a developer.
+<p>
+  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-0d1117?style=for-the-badge&labelColor=1f2937"/>
+  <img src="https://img.shields.io/badge/👯_Pair_Extraordinaire-0d1117?style=for-the-badge&labelColor=1f2937"/>
+  <img src="https://img.shields.io/badge/🦈_Pull_Shark-0d1117?style=for-the-badge&labelColor=1f2937"/>
+  <img src="https://img.shields.io/badge/⚡_Quickdraw-0d1117?style=for-the-badge&labelColor=1f2937"/>
+  <img src="https://img.shields.io/badge/🚀_YOLO-0d1117?style=for-the-badge&labelColor=1f2937"/>
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</p>
-</td>
 
-<td width="50%">
-<h3 align="center">☕ Java POS System</h3>
-<div align="center">
-  <a href="https://github.com/chathunga2007" target="_blank">
-    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-In_Progress-ff6347?style=for-the-badge&labelColor=0d1117" />
-</div>
-<br/>
-<p align="center">
-  A Point-of-Sale system built with Java and MySQL, featuring inventory management, billing, and reporting modules.
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white"/>
-</p>
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-  <h3 align="center">🌿 Spring Boot REST API</h3>
-  <div align="center">
-    <a href="https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Backend" target="_blank">
-      <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Backend" target="_blank">
-      <img src="https://img.shields.io/badge/Status-Active-2ea44f?style=for-the-badge&labelColor=0d1117" />
-    </a>
-  </div>
-  <br/>
-  <p align="center">
-    A RESTful backend API built with Spring Boot, featuring JWT authentication, MySQL database and Postman-tested endpoints.
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
-    <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-  </p>
-</td>
-
-<td width="50%">
-<h3 align="center">📱 Flutter Mobile App</h3>
-<div align="center">
-  <a href="https://github.com/chathunga2007" target="_blank">
-    <img src="https://img.shields.io/badge/⭐_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Coming_Soon-00d4ff?style=for-the-badge&labelColor=0d1117" />
-</div>
-<br/>
-<p align="center">
-  A cross-platform mobile application built with Flutter & Dart with a modern UI and smooth user experience.
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-</p>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/chathunga2007?tab=repositories">
-    <img src="https://img.shields.io/badge/🗂️_View_All_My_Repositories-00d4ff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white"/>
-  </a>
 </div>
 
 <br/>
@@ -322,51 +469,51 @@
 
 <div align="center">
 
-  <h2>📊 Skill Proficiency</h2>
+  <h2>📊 Core Skill Focus</h2>
   <br/>
 
   <table>
     <tr>
-      <td align="right"><b>HTML/CSS</b></td>
-      <td><img src="https://geps.dev/progress/95?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="HTML/CSS Progress" /></td>
+      <td align="right"><b>Java &amp; Spring Boot</b></td>
+      <td><img src="https://geps.dev/progress/90?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Java Progress" /></td>
+      <td><b>90%</b></td>
+      <td>🔥 Core Strength</td>
+    </tr>
+    <tr>
+      <td align="right"><b>HTML / CSS / Tailwind</b></td>
+      <td><img src="https://geps.dev/progress/95?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Frontend Styling Progress" /></td>
       <td><b>95%</b></td>
       <td>⚡ Expert</td>
     </tr>
     <tr>
-      <td align="right"><b>JavaScript</b></td>
-      <td><img src="https://geps.dev/progress/85?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="JS Progress" /></td>
-      <td><b>85%</b></td>
+      <td align="right"><b>TypeScript &amp; JavaScript</b></td>
+      <td><img src="https://geps.dev/progress/88?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="TS/JS Progress" /></td>
+      <td><b>88%</b></td>
       <td>🚀 Advanced</td>
     </tr>
     <tr>
-      <td align="right"><b>Java</b></td>
-      <td><img src="https://geps.dev/progress/80?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Java Progress" /></td>
-      <td><b>80%</b></td>
-      <td>🔥 Advanced</td>
+      <td align="right"><b>React 19 &amp; Vite</b></td>
+      <td><img src="https://geps.dev/progress/85?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="React Progress" /></td>
+      <td><b>85%</b></td>
+      <td>⚛️ Production</td>
     </tr>
     <tr>
-      <td align="right"><b>MySQL</b></td>
-      <td><img src="https://geps.dev/progress/75?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="MySQL Progress" /></td>
-      <td><b>75%</b></td>
+      <td align="right"><b>Python, FastAPI &amp; Desktop</b></td>
+      <td><img src="https://geps.dev/progress/82?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Python Progress" /></td>
+      <td><b>82%</b></td>
+      <td>🐍 Versatile</td>
+    </tr>
+    <tr>
+      <td align="right"><b>MySQL, MongoDB &amp; Firebase</b></td>
+      <td><img src="https://geps.dev/progress/80?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Databases Progress" /></td>
+      <td><b>80%</b></td>
       <td>💾 Proficient</td>
     </tr>
     <tr>
-      <td align="right"><b>Python</b></td>
-      <td><img src="https://geps.dev/progress/65?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Python Progress" /></td>
-      <td><b>65%</b></td>
-      <td>📈 Intermediate</td>
-    </tr>
-    <tr>
-      <td align="right"><b>React</b></td>
-      <td><img src="https://geps.dev/progress/55?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="React Progress" /></td>
-      <td><b>55%</b></td>
-      <td>🌱 Growing</td>
-    </tr>
-    <tr>
-      <td align="right"><b>Flutter/Dart</b></td>
-      <td><img src="https://geps.dev/progress/45?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Flutter Progress" /></td>
-      <td><b>45%</b></td>
-      <td>📱 Learning</td>
+      <td align="right"><b>React Native &amp; Expo</b></td>
+      <td><img src="https://geps.dev/progress/75?dangerColor=8a2be2&warningColor=00d4ff&successColor=00e676" alt="Mobile Progress" /></td>
+      <td><b>75%</b></td>
+      <td>📱 Growing Fast</td>
     </tr>
   </table>
 
@@ -412,13 +559,11 @@
 ## 🐍 Contribution Snake
 
 <div align="center">
-  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" width="100%" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" width="100%" />
+  </picture>
 </div>
 
 <br/>
@@ -433,17 +578,14 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chathunga%20Bimsara-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chathunga-bimsara-02a728387/)
 [![GitHub](https://img.shields.io/badge/GitHub-chathunga2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chathunga2007)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chathunga-bimsara-portfolio-web.vercel.app/)
 [![YouTube](https://img.shields.io/badge/YouTube-Chathunga%20Bimsara-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@chathungabimsara2007)
 [![Instagram](https://img.shields.io/badge/Instagram-@chathunga200711-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chathunga200711/)
 [![Facebook](https://img.shields.io/badge/Facebook-Chathunga%20Bimsara-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/profile.php?id=61571681231357)
 [![Gmail](https://img.shields.io/badge/Gmail-wggachathungabimsara2007@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wggachathungabimsara2007@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chathunga-bimsara-portfolio-web.vercel.app/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-ChathungaBimsara-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ChathungaBimsara)
 
 </div>
-
-<br/>
-
 
 <br/>
 
@@ -455,9 +597,9 @@
 
 <div align="center">
 
-| 🌙 Night Owl | ☕ Fuel | 🎯 Focus | 🎮 When Bored | 🌏 Dream |
+| 🌙 Night Owl | ☕ Fuel | 🎯 Focus | 🎮 Off-Clock | 🌏 Vision |
 |:---:|:---:|:---:|:---:|:---:|
-| Best code after midnight | Coffee & Code | One bug at a time | YouTube or Gaming | Build impactful software |
+| Best code after midnight | Coffee & Code | Ship real-world systems | YouTube, Content & Gaming | Build impactful software |
 
 </div>
 
@@ -474,12 +616,6 @@
 > ### 💡 *"The only way to do great work is to love what you do."*
 > **— Steve Jobs**
 
-</div>
-
-<br/>
-
-<div align="center">
-
 > ### 🚀 *"First, solve the problem. Then, write the code."*
 > **— John Johnson**
 
@@ -493,7 +629,7 @@
 
 <div align="center">
 
-If you like what I do and want to support my open-source journey:
+If you like what I build and want to support my open-source journey:
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chathunga2007)
 [![GitHub Sponsor](https://img.shields.io/badge/Sponsor%20Me-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/chathunga2007)
@@ -506,416 +642,12 @@ If you like what I do and want to support my open-source journey:
 <br/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30&height=140&section=footer&fontColor=ffffff&desc=✨%20Thanks%20For%20Visiting%20•%20Come%20Back%20Soon%20✨&descSize=17&descAlignY=60&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30&height=140&section=footer&fontColor=ffffff&desc=%E2%9C%A8%20Thanks%20For%20Visiting%20%E2%80%A2%20Come%20Back%20Soon%20%E2%9C%A8&descSize=17&descAlignY=60&descAlign=50"/>
 </p>
 
 <div align="center">
   <sub>
-    Made with ❤️ by <a href="https://github.com/chathunga2007"><strong>Chathunga Bimsara</strong></a> | 
-    <a href="https://chathunga-bimsara-portfolio-web.vercel.app/">🌐 Portfolio</a> | Last Updated: September 2026
+    Made with ❤️ by <a href="https://github.com/chathunga2007"><strong>Chathunga Bimsara</strong></a> |
+    <a href="https://chathunga-bimsara-portfolio-web.vercel.app/">🌐 Portfolio</a> | Last Updated: December 2026
   </sub>
 </div>
-
-<!-- Updated: Sun Jun  7 09:13:02 UTC 2026 -->
-
-<!-- Updated: Mon Jun  8 03:50:59 UTC 2026 -->
-
-<!-- Updated: Tue Jun  9 02:55:20 UTC 2026 -->
-
-<!-- Updated: Wed Jun 10 03:33:09 UTC 2026 -->
-
-<!-- Updated: Thu Jun 11 03:46:15 UTC 2026 -->
-
-<!-- Updated: Fri Jun 12 03:44:12 UTC 2026 -->
-
-<!-- Updated: Sat Jun 13 03:32:49 UTC 2026 -->
-
-<!-- Updated: Sun Jun 14 03:53:27 UTC 2026 -->
-
-<!-- Updated: Mon Jun 15 04:05:37 UTC 2026 -->
-
-<!-- Updated: Tue Jun 16 03:55:29 UTC 2026 -->
-
-<!-- Updated: Wed Jun 17 03:56:42 UTC 2026 -->
-
-<!-- Updated: Thu Jun 18 03:43:57 UTC 2026 -->
-
-<!-- Updated: Fri Jun 19 04:06:49 UTC 2026 -->
-
-<!-- Updated: Sat Jun 20 03:30:14 UTC 2026 -->
-
-<!-- Updated: Sun Jun 21 04:00:56 UTC 2026 -->
-
-<!-- Updated: Mon Jun 22 04:02:26 UTC 2026 -->
-
-<!-- Updated: Tue Jun 23 03:23:27 UTC 2026 -->
-
-<!-- Updated: Wed Jun 24 03:24:59 UTC 2026 -->
-
-<!-- Updated: Thu Jun 25 03:23:06 UTC 2026 -->
-
-<!-- Updated: Fri Jun 26 03:31:25 UTC 2026 -->
-
-<!-- Updated: Sat Jun 27 02:54:14 UTC 2026 -->
-
-<!-- Updated: Sun Jun 28 03:36:58 UTC 2026 -->
-
-<!-- Updated: Mon Jun 29 03:41:38 UTC 2026 -->
-
-<!-- Updated: Tue Jun 30 03:29:24 UTC 2026 -->
-
-<!-- Updated: Wed Jul  1 03:38:20 UTC 2026 -->
-
-<!-- Updated: Thu Jul  2 03:23:34 UTC 2026 -->
-
-<!-- Updated: Fri Jul  3 02:46:47 UTC 2026 -->
-
-<!-- Updated: Sat Jul  4 02:42:27 UTC 2026 -->
-
-<!-- Updated: Sun Jul  5 02:53:17 UTC 2026 -->
-
-<!-- Updated: Mon Jul  6 03:20:17 UTC 2026 -->
-
-<!-- Updated: Tue Jul  7 02:53:39 UTC 2026 -->
-
-<!-- Updated: Wed Jul  8 02:30:39 UTC 2026 -->
-
-<!-- Updated: Thu Jul  9 02:47:42 UTC 2026 -->
-
-<!-- Updated: Fri Jul 10 02:50:19 UTC 2026 -->
-
-<!-- Updated: Sat Jul 11 02:28:15 UTC 2026 -->
-
-<!-- Updated: Sun Jul 12 02:33:31 UTC 2026 -->
-
-<!-- Updated: Mon Jul 13 02:35:09 UTC 2026 -->
-
-<!-- Updated: Tue Jul 14 02:14:42 UTC 2026 -->
-
-<!-- Updated: Wed Jul 15 02:12:30 UTC 2026 -->
-
-<!-- Updated: Thu Jul 16 02:25:13 UTC 2026 -->
-
-<!-- Updated: Fri Jul 17 02:28:00 UTC 2026 -->
-
-<!-- Updated: Sat Jul 18 02:13:07 UTC 2026 -->
-
-<!-- Updated: Sun Jul 19 02:30:56 UTC 2026 -->
-
-<!-- Updated: Mon Jul 20 03:38:57 UTC 2026 -->
-
-<!-- Updated: Tue Jul 21 02:28:55 UTC 2026 -->
-
-<!-- Updated: Wed Jul 22 02:27:50 UTC 2026 -->
-
-<!-- Updated: Thu Jul 23 02:32:21 UTC 2026 -->
-
-<!-- Updated: Fri Jul 24 02:29:36 UTC 2026 -->
-
-<!-- Updated: Sat Jul 25 02:27:57 UTC 2026 -->
-
-<!-- Updated: Sun Jul 26 02:34:30 UTC 2026 -->
-
-<!-- Updated: Mon Jul 27 02:42:37 UTC 2026 -->
-
-<!-- Updated: Tue Jul 28 02:22:35 UTC 2026 -->
-
-<!-- Updated: Wed Jul 29 02:26:42 UTC 2026 -->
-
-<!-- Updated: Thu Jul 30 02:09:07 UTC 2026 -->
-
-<!-- Updated: Fri Jul 31 02:36:29 UTC 2026 -->
-
-<!-- Updated: Sat Aug  1 02:35:32 UTC 2026 -->
-
-<!-- Updated: Sun Aug  2 02:34:07 UTC 2026 -->
-
-<!-- Updated: Mon Aug  3 02:35:51 UTC 2026 -->
-
-<!-- Updated: Tue Aug  4 02:20:34 UTC 2026 -->
-
-<!-- Updated: Wed Aug  5 02:20:24 UTC 2026 -->
-
-<!-- Updated: Thu Aug  6 02:23:19 UTC 2026 -->
-
-<!-- Updated: Fri Aug  7 02:32:50 UTC 2026 -->
-
-<!-- Updated: Sat Aug  8 01:22:20 UTC 2026 -->
-
-<!-- Updated: Sun Aug  9 01:27:34 UTC 2026 -->
-
-<!-- Updated: Mon Aug 10 01:37:19 UTC 2026 -->
-
-<!-- Updated: Tue Aug 11 01:27:01 UTC 2026 -->
-
-<!-- Updated: Wed Aug 12 01:44:36 UTC 2026 -->
-
-<!-- Updated: Thu Aug 13 01:46:54 UTC 2026 -->
-
-<!-- Updated: Fri Aug 14 01:44:51 UTC 2026 -->
-
-<!-- Updated: Sat Aug 15 01:05:14 UTC 2026 -->
-
-<!-- Updated: Sun Aug 16 01:09:09 UTC 2026 -->
-
-<!-- Updated: Mon Aug 17 01:06:50 UTC 2026 -->
-
-<!-- Updated: Tue Aug 18 01:04:53 UTC 2026 -->
-
-<!-- Updated: Wed Aug 19 01:05:31 UTC 2026 -->
-
-<!-- Updated: Thu Aug 20 01:05:12 UTC 2026 -->
-
-<!-- Updated: Fri Aug 21 01:08:40 UTC 2026 -->
-
-<!-- Updated: Sat Aug 22 01:04:53 UTC 2026 -->
-
-<!-- Updated: Sun Aug 23 01:10:08 UTC 2026 -->
-
-<!-- Updated: Mon Aug 24 01:08:12 UTC 2026 -->
-
-<!-- Updated: Tue Aug 25 01:06:44 UTC 2026 -->
-
-<!-- Updated: Wed Aug 26 01:09:07 UTC 2026 -->
-
-<!-- Updated: Thu Aug 27 07:17:38 UTC 2026 -->
-
-<!-- Updated: Fri Aug 28 09:31:34 UTC 2026 -->
-
-<!-- Updated: Sat Aug 29 05:38:06 UTC 2026 -->
-
-<!-- Updated: Sun Aug 30 03:37:46 UTC 2026 -->
-
-<!-- Updated: Mon Aug 31 03:37:41 UTC 2026 -->
-
-<!-- Updated: Tue Sep  1 03:34:02 UTC 2026 -->
-
-<!-- Updated: Wed Sep  2 02:52:07 UTC 2026 -->
-
-<!-- Updated: Thu Sep  3 02:55:35 UTC 2026 -->
-
-<!-- Updated: Fri Sep  4 02:55:00 UTC 2026 -->
-
-<!-- Updated: Sat Sep  5 02:56:52 UTC 2026 -->
-
-<!-- Updated: Sun Sep  6 02:55:48 UTC 2026 -->
-
-<!-- Updated: Mon Sep  7 02:53:19 UTC 2026 -->
-
-<!-- Updated: Tue Sep  8 03:03:17 UTC 2026 -->
-
-<!-- Updated: Wed Sep  9 03:04:24 UTC 2026 -->
-
-<!-- Updated: Thu Sep 10 03:04:49 UTC 2026 -->
-
-<!-- Updated: Fri Sep 11 02:59:53 UTC 2026 -->
-
-<!-- Updated: Sat Sep 12 03:07:28 UTC 2026 -->
-
-<!-- Updated: Sun Sep 13 03:09:19 UTC 2026 -->
-
-<!-- Updated: Mon Sep 14 03:22:33 UTC 2026 -->
-
-<!-- Updated: Tue Sep 15 03:23:47 UTC 2026 -->
-
-<!-- Updated: Wed Sep 16 03:19:51 UTC 2026 -->
-
-<!-- Updated: Thu Sep 17 03:25:33 UTC 2026 -->
-
-<!-- Updated: Fri Sep 18 03:11:43 UTC 2026 -->
-
-<!-- Updated: Sat Sep 19 03:07:57 UTC 2026 -->
-
-<!-- Updated: Sun Sep 20 03:24:32 UTC 2026 -->
-
-<!-- Updated: Mon Sep 21 03:19:25 UTC 2026 -->
-
-<!-- Updated: Tue Sep 22 03:18:52 UTC 2026 -->
-
-<!-- Updated: Wed Sep 23 03:19:28 UTC 2026 -->
-
-<!-- Updated: Thu Sep 24 03:09:05 UTC 2026 -->
-
-<!-- Updated: Fri Sep 25 03:25:55 UTC 2026 -->
-
-<!-- Updated: Sat Sep 26 03:31:30 UTC 2026 -->
-
-<!-- Updated: Sun Sep 27 03:40:17 UTC 2026 -->
-
-<!-- Updated: Mon Sep 28 03:38:58 UTC 2026 -->
-
-<!-- Updated: Tue Sep 29 04:14:15 UTC 2026 -->
-
-<!-- Updated: Wed Sep 30 03:58:46 UTC 2026 -->
-
-<!-- Updated: Thu Oct  1 04:09:29 UTC 2026 -->
-
-<!-- Updated: Fri Oct  2 04:03:20 UTC 2026 -->
-
-<!-- Updated: Sat Oct  3 03:47:56 UTC 2026 -->
-
-<!-- Updated: Sun Oct  4 04:18:35 UTC 2026 -->
-
-<!-- Updated: Mon Oct  5 04:03:11 UTC 2026 -->
-
-<!-- Updated: Tue Oct  6 04:52:15 UTC 2026 -->
-
-<!-- Updated: Wed Oct  7 04:18:36 UTC 2026 -->
-
-<!-- Updated: Thu Oct  8 04:30:27 UTC 2026 -->
-
-<!-- Updated: Fri Oct  9 04:33:59 UTC 2026 -->
-
-<!-- Updated: Sat Oct 10 04:19:53 UTC 2026 -->
-
-<!-- Updated: Sun Oct 11 03:59:50 UTC 2026 -->
-
-<!-- Updated: Mon Oct 12 04:19:54 UTC 2026 -->
-
-<!-- Updated: Tue Oct 13 05:28:40 UTC 2026 -->
-
-<!-- Updated: Wed Oct 14 03:31:52 UTC 2026 -->
-
-<!-- Updated: Thu Oct 15 03:11:46 UTC 2026 -->
-
-<!-- Updated: Fri Oct 16 03:07:32 UTC 2026 -->
-
-<!-- Updated: Sat Oct 17 02:59:22 UTC 2026 -->
-
-<!-- Updated: Sun Oct 18 03:01:04 UTC 2026 -->
-
-<!-- Updated: Mon Oct 19 03:15:20 UTC 2026 -->
-
-<!-- Updated: Tue Oct 20 03:24:00 UTC 2026 -->
-
-<!-- Updated: Wed Oct 21 03:18:59 UTC 2026 -->
-
-<!-- Updated: Thu Oct 22 03:17:23 UTC 2026 -->
-
-<!-- Updated: Fri Oct 23 03:22:54 UTC 2026 -->
-
-<!-- Updated: Sat Oct 24 03:16:49 UTC 2026 -->
-
-<!-- Updated: Sun Oct 25 03:12:12 UTC 2026 -->
-
-<!-- Updated: Mon Oct 26 03:12:41 UTC 2026 -->
-
-<!-- Updated: Tue Oct 27 03:42:38 UTC 2026 -->
-
-<!-- Updated: Wed Oct 28 03:58:54 UTC 2026 -->
-
-<!-- Updated: Thu Oct 29 04:22:29 UTC 2026 -->
-
-<!-- Updated: Fri Oct 30 04:22:19 UTC 2026 -->
-
-<!-- Updated: Sat Oct 31 04:01:50 UTC 2026 -->
-
-<!-- Updated: Sun Nov  1 04:24:19 UTC 2026 -->
-
-<!-- Updated: Mon Nov  2 04:25:48 UTC 2026 -->
-
-<!-- Updated: Tue Nov  3 05:21:04 UTC 2026 -->
-
-<!-- Updated: Wed Nov  4 04:50:20 UTC 2026 -->
-
-<!-- Updated: Thu Nov  5 05:06:17 UTC 2026 -->
-
-<!-- Updated: Fri Nov  6 05:05:47 UTC 2026 -->
-
-<!-- Updated: Sat Nov  7 04:39:21 UTC 2026 -->
-
-<!-- Updated: Sun Nov  8 04:27:01 UTC 2026 -->
-
-<!-- Updated: Mon Nov  9 04:39:55 UTC 2026 -->
-
-<!-- Updated: Tue Nov 10 05:56:12 UTC 2026 -->
-
-<!-- Updated: Wed Nov 11 04:42:34 UTC 2026 -->
-
-<!-- Updated: Thu Nov 12 05:44:58 UTC 2026 -->
-
-<!-- Updated: Fri Nov 13 05:03:12 UTC 2026 -->
-
-<!-- Updated: Sat Nov 14 04:55:31 UTC 2026 -->
-
-<!-- Updated: Sun Nov 15 04:48:42 UTC 2026 -->
-
-<!-- Updated: Mon Nov 16 04:45:01 UTC 2026 -->
-
-<!-- Updated: Tue Nov 17 06:32:14 UTC 2026 -->
-
-<!-- Updated: Wed Nov 18 05:54:29 UTC 2026 -->
-
-<!-- Updated: Thu Nov 19 05:54:14 UTC 2026 -->
-
-<!-- Updated: Fri Nov 20 05:43:03 UTC 2026 -->
-
-<!-- Updated: Sat Nov 21 05:38:11 UTC 2026 -->
-
-<!-- Updated: Sun Nov 22 05:03:31 UTC 2026 -->
-
-<!-- Updated: Mon Nov 23 05:45:55 UTC 2026 -->
-
-<!-- Updated: Tue Nov 24 08:23:36 UTC 2026 -->
-
-<!-- Updated: Wed Nov 25 06:59:09 UTC 2026 -->
-
-<!-- Updated: Thu Nov 26 06:51:12 UTC 2026 -->
-
-<!-- Updated: Fri Nov 27 06:43:37 UTC 2026 -->
-
-<!-- Updated: Sat Nov 28 06:17:45 UTC 2026 -->
-
-<!-- Updated: Sun Nov 29 05:37:25 UTC 2026 -->
-
-<!-- Updated: Mon Nov 30 06:10:20 UTC 2026 -->
-
-<!-- Updated: Tue Dec  1 14:16:13 UTC 2026 -->
-
-<!-- Updated: Wed Dec  2 20:04:36 UTC 2026 -->
-
-<!-- Updated: Thu Dec  3 23:45:41 UTC 2026 -->
-
-<!-- Updated: Fri Dec  4 12:56:49 UTC 2026 -->
-
-<!-- Updated: Sat Dec  5 05:59:59 UTC 2026 -->
-
-<!-- Updated: Sun Dec  6 05:49:07 UTC 2026 -->
-
-<!-- Updated: Mon Dec  7 06:13:33 UTC 2026 -->
-
-<!-- Updated: Tue Dec  8 09:49:08 UTC 2026 -->
-
-<!-- Updated: Wed Dec  9 09:38:45 UTC 2026 -->
-
-<!-- Updated: Thu Dec 10 12:59:17 UTC 2026 -->
-
-<!-- Updated: Fri Dec 11 13:40:41 UTC 2026 -->
-
-<!-- Updated: Sat Dec 12 13:40:48 UTC 2026 -->
-
-<!-- Updated: Sun Dec 13 11:41:04 UTC 2026 -->
-
-<!-- Updated: Mon Dec 14 12:26:43 UTC 2026 -->
-
-<!-- Updated: Tue Dec 15 18:18:49 UTC 2026 -->
-
-<!-- Updated: Wed Dec 16 10:59:09 UTC 2026 -->
-
-<!-- Updated: Thu Dec 17 04:39:40 UTC 2026 -->
-
-<!-- Updated: Fri Dec 18 03:55:47 UTC 2026 -->
-
-<!-- Updated: Sat Dec 19 03:51:54 UTC 2026 -->
-
-<!-- Updated: Sun Dec 20 03:39:47 UTC 2026 -->
-
-<!-- Updated: Mon Dec 21 03:57:18 UTC 2026 -->
-
-<!-- Updated: Tue Dec 22 05:33:23 UTC 2026 -->
-
-<!-- Updated: Wed Dec 23 04:47:25 UTC 2026 -->
-
-<!-- Updated: Thu Dec 24 04:52:57 UTC 2026 -->
-
-<!-- Updated: Fri Dec 25 04:39:31 UTC 2026 -->
