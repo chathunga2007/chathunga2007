@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 165" width="100%" height="165">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0a1022"/>
+    </linearGradient>
+    <radialGradient id="cOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cPill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="cBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="cClip"><rect width="960" height="165" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+  <g clip-path="url(#cClip)">
+    <rect width="960" height="165" fill="url(#cBg)"/>
+    <g filter="url(#cBlur)">
+      <circle cx="220" cy="80" r="140" fill="url(#cOrb1)"/>
+      <circle cx="740" cy="85" r="140" fill="url(#cOrb2)"/>
+    </g>
+
+    <rect x="8" y="8" width="944" height="149" rx="16" fill="url(#cGlass)" stroke="url(#cRim)" stroke-width="1.3"/>
+    <line x1="28" y1="9" x2="932" y2="9" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
+
+    <text x="480" y="38" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="700" class="s">
+      💡 "First, solve the problem. Then, write the code." — <tspan fill="#38bdf8">John Johnson</tspan>
+    </text>
+
+    <!-- 5 Frosted Mini-Pills -->
+    <g transform="translate(26, 56)">
+      <rect x="0" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="86" y="29" text-anchor="middle" fill="#c084fc" font-size="13" font-weight="700" class="s">🌙 Night Owl</text>
+      <text x="86" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Best code after</text>
+      <text x="86" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">midnight</text>
+
+      <rect x="184" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="270" y="29" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700" class="s">☕ Fuel</text>
+      <text x="270" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Coffee, curiosity</text>
+      <text x="270" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">&amp; clean commits</text>
+
+      <rect x="368" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="454" y="29" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="700" class="s">🎯 Focus</text>
+      <text x="454" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Ship production</text>
+      <text x="454" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">real-world apps</text>
+
+      <rect x="552" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="638" y="29" text-anchor="middle" fill="#f472b6" font-size="13" font-weight="700" class="s">🎮 Off-Clock</text>
+      <text x="638" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">YouTube, tech</text>
+      <text x="638" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">writing &amp; gaming</text>
+
+      <rect x="736" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="822" y="29" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700" class="s">🌏 Vision</text>
+      <text x="822" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Build impactful</text>
+      <text x="822" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">global software</text>
+    </g>
+  </g>
+</svg>
