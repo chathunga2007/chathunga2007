@@ -1,21 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="100%" height="285">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 295" width="100%" height="295">
   <defs>
     <linearGradient id="agBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="100%" stop-color="#0d1323"/>
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0a1022"/>
+    </linearGradient>
+    <radialGradient id="agOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
     <linearGradient id="agArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.38"/>
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.02"/>
     </linearGradient>
     <linearGradient id="agArea2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0.0"/>
     </linearGradient>
-    <linearGradient id="agBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    <linearGradient id="agBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
     </linearGradient>
+    <filter id="agBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
     <filter id="dotGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
@@ -24,7 +40,7 @@
       </feMerge>
     </filter>
     <clipPath id="agClip">
-      <rect width="960" height="285" rx="16"/>
+      <rect width="960" height="295" rx="18"/>
     </clipPath>
   </defs>
 
@@ -48,73 +64,81 @@
   </style>
 
   <g clip-path="url(#agClip)">
-    <rect width="960" height="285" fill="url(#agBg)"/>
+    <rect width="960" height="295" fill="url(#agBg)"/>
 
-    <!-- Title & Legend -->
-    <text x="32" y="38" fill="#00d4ff" font-size="15" font-weight="700" class="m">📈 2026 REPOSITORY VELOCITY &amp; SHIPPING ACTIVITY</text>
+    <!-- Ambient Blurred Aurora -->
+    <g filter="url(#agBlur)">
+      <circle cx="380" cy="110" r="175" fill="url(#agOrb1)"/>
+      <circle cx="760" cy="160" r="175" fill="url(#agOrb2)"/>
+    </g>
 
-    <circle cx="676" cy="33" r="5" fill="#00d4ff"/>
-    <text x="688" y="38" fill="#e2e8f0" font-size="12.5" class="m">Active Repos</text>
-    <circle cx="804" cy="33" r="5" fill="#a855f7"/>
-    <text x="816" y="38" fill="#e2e8f0" font-size="12.5" class="m">New Shipped</text>
+    <!-- Frosted Glass Panel -->
+    <rect x="8" y="8" width="944" height="279" rx="16" fill="url(#agGlass)" stroke="url(#agBorder)" stroke-width="1.3"/>
+    <line x1="28" y1="9" x2="932" y2="9" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
 
-    <!-- Grid lines (Y: 0, 5, 10, 15 -> y=230, 180, 130, 80; 10px per repo) -->
-    <line x1="66" y1="80" x2="922" y2="80" stroke="#1e293b" stroke-dasharray="4 4"/>
-    <text x="54" y="84" text-anchor="end" fill="#64748b" font-size="12" class="m">15</text>
+    <!-- Title & Glass Legend -->
+    <text x="32" y="42" fill="#38bdf8" font-size="14.5" font-weight="700" class="m">📈 2026 REPOSITORY VELOCITY &amp; SHIPPING ACTIVITY</text>
 
-    <line x1="66" y1="130" x2="922" y2="130" stroke="#1e293b" stroke-dasharray="4 4"/>
-    <text x="54" y="134" text-anchor="end" fill="#64748b" font-size="12" class="m">10</text>
+    <rect x="658" y="21" width="272" height="28" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="678" cy="35" r="4.5" fill="#00d4ff"/>
+    <text x="690" y="39" fill="#e2e8f0" font-size="12" class="m">Active Repos</text>
+    <circle cx="804" cy="35" r="4.5" fill="#a855f7"/>
+    <text x="816" y="39" fill="#e2e8f0" font-size="12" class="m">New Shipped</text>
 
-    <line x1="66" y1="180" x2="922" y2="180" stroke="#1e293b" stroke-dasharray="4 4"/>
-    <text x="54" y="184" text-anchor="end" fill="#64748b" font-size="12" class="m">5</text>
+    <!-- Grid lines -->
+    <line x1="66" y1="86" x2="922" y2="86" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+    <text x="54" y="90" text-anchor="end" fill="#64748b" font-size="12" class="m">15</text>
 
-    <line x1="66" y1="230" x2="922" y2="230" stroke="#334155"/>
-    <text x="54" y="234" text-anchor="end" fill="#64748b" font-size="12" class="m">0</text>
+    <line x1="66" y1="136" x2="922" y2="136" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+    <text x="54" y="140" text-anchor="end" fill="#64748b" font-size="12" class="m">10</text>
 
-    <!-- X positions (Jan..Dec): 80, 155, 230, 305, 380, 455, 530, 605, 680, 755, 830, 905 -->
-    <!-- Created (New Shipped): Jan 7(160), Feb 2(210), Mar 6(170), Apr 3(200), May 12(110), Jun 4(190), Jul 6(170), Aug 9(140), Sep 7(160), Oct 8(150), Nov 3(200), Dec 1(220) -->
-    <polygon points="80,230 80,160 155,210 230,170 305,200 380,110 455,190 530,170 605,140 680,160 755,150 830,200 905,220 905,230" fill="url(#agArea2)"/>
-    <polyline points="80,160 155,210 230,170 305,200 380,110 455,190 530,170 605,140 680,160 755,150 830,200 905,220" fill="none" stroke="#a855f7" stroke-width="2.2" stroke-dasharray="6 4"/>
+    <line x1="66" y1="186" x2="922" y2="186" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+    <text x="54" y="190" text-anchor="end" fill="#64748b" font-size="12" class="m">5</text>
 
-    <!-- Active Repos: Jan 3(200), Feb 4(190), Mar 4(190), Apr 2(210), May 14(90), Jun 3(200), Jul 8(150), Aug 6(170), Sep 6(170), Oct 11(120), Nov 4(190), Dec 3(200) -->
-    <polygon points="80,230 80,200 155,190 230,190 305,210 380,90 455,200 530,150 605,170 680,170 755,120 830,190 905,200 905,230" fill="url(#agArea)"/>
-    <polyline class="drawLine" points="80,200 155,190 230,190 305,210 380,90 455,200 530,150 605,170 680,170 755,120 830,190 905,200" fill="none" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#dotGlow)"/>
+    <line x1="66" y1="236" x2="922" y2="236" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="54" y="240" text-anchor="end" fill="#64748b" font-size="12" class="m">0</text>
 
-    <!-- Data points (Active) -->
-    <circle cx="80" cy="200" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="155" cy="190" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="230" cy="190" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="305" cy="210" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle class="pulsePt" cx="380" cy="90" r="6" fill="#00d4ff" stroke="#ffffff" stroke-width="2" filter="url(#dotGlow)"/>
-    <circle cx="455" cy="200" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="530" cy="150" r="4.5" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="605" cy="170" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="680" cy="170" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle class="pulsePt" cx="755" cy="120" r="5.5" fill="#00d4ff" stroke="#ffffff" stroke-width="2" filter="url(#dotGlow)"/>
-    <circle cx="830" cy="190" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
-    <circle cx="905" cy="200" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <!-- Created (New Shipped) -->
+    <polygon points="80,236 80,166 155,216 230,176 305,206 380,116 455,196 530,176 605,146 680,166 755,156 830,206 905,226 905,236" fill="url(#agArea2)"/>
+    <polyline points="80,166 155,216 230,176 305,206 380,116 455,196 530,176 605,146 680,166 755,156 830,206 905,226" fill="none" stroke="#a855f7" stroke-width="2.2" stroke-dasharray="6 4"/>
 
-    <!-- Peak Callouts -->
-    <rect x="315" y="56" width="130" height="24" rx="12" fill="#0f172a" stroke="#00d4ff" stroke-opacity="0.7"/>
-    <text x="380" y="72" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700" class="m">MAY PEAK: 14</text>
+    <!-- Active Repos -->
+    <polygon points="80,236 80,206 155,196 230,196 305,216 380,96 455,206 530,156 605,176 680,176 755,126 830,196 905,206 905,236" fill="url(#agArea)"/>
+    <polyline class="drawLine" points="80,206 155,196 230,196 305,216 380,96 455,206 530,156 605,176 680,176 755,126 830,196 905,206" fill="none" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#dotGlow)"/>
 
-    <rect x="688" y="86" width="134" height="24" rx="12" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.7"/>
-    <text x="755" y="102" text-anchor="middle" fill="#e9d5ff" font-size="11.5" font-weight="700" class="m">OCT SPRINT: 11</text>
+    <!-- Data points -->
+    <circle cx="80" cy="206" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="155" cy="196" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="230" cy="196" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="305" cy="216" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle class="pulsePt" cx="380" cy="96" r="6" fill="#00d4ff" stroke="#ffffff" stroke-width="2" filter="url(#dotGlow)"/>
+    <circle cx="455" cy="206" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="530" cy="156" r="4.5" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="605" cy="176" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="680" cy="176" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle class="pulsePt" cx="755" cy="126" r="5.5" fill="#00d4ff" stroke="#ffffff" stroke-width="2" filter="url(#dotGlow)"/>
+    <circle cx="830" cy="196" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="905" cy="206" r="4" fill="#ffffff" stroke="#00d4ff" stroke-width="2"/>
+
+    <!-- Glass Peak Callouts -->
+    <rect x="315" y="60" width="130" height="24" rx="12" fill="#0f172a" fill-opacity="0.75" stroke="#00d4ff" stroke-opacity="0.7"/>
+    <text x="380" y="76" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700" class="m">MAY PEAK: 14</text>
+
+    <rect x="688" y="90" width="134" height="24" rx="12" fill="#0f172a" fill-opacity="0.75" stroke="#a855f7" stroke-opacity="0.7"/>
+    <text x="755" y="106" text-anchor="middle" fill="#e9d5ff" font-size="11.5" font-weight="700" class="m">OCT SPRINT: 11</text>
 
     <!-- Month Labels -->
-    <text x="80" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jan</text>
-    <text x="155" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Feb</text>
-    <text x="230" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Mar</text>
-    <text x="305" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Apr</text>
-    <text x="380" y="256" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700" class="m">May</text>
-    <text x="455" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jun</text>
-    <text x="530" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jul</text>
-    <text x="605" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Aug</text>
-    <text x="680" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Sep</text>
-    <text x="755" y="256" text-anchor="middle" fill="#c084fc" font-size="12.5" font-weight="700" class="m">Oct</text>
-    <text x="830" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Nov</text>
-    <text x="905" y="256" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Dec</text>
-
-    <rect x="1" y="1" width="958" height="283" rx="15" fill="none" stroke="url(#agBorder)" stroke-width="1.6"/>
+    <text x="80" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jan</text>
+    <text x="155" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Feb</text>
+    <text x="230" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Mar</text>
+    <text x="305" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Apr</text>
+    <text x="380" y="262" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700" class="m">May</text>
+    <text x="455" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jun</text>
+    <text x="530" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Jul</text>
+    <text x="605" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Aug</text>
+    <text x="680" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Sep</text>
+    <text x="755" y="262" text-anchor="middle" fill="#c084fc" font-size="12.5" font-weight="700" class="m">Oct</text>
+    <text x="830" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Nov</text>
+    <text x="905" y="262" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="m">Dec</text>
   </g>
 </svg>
