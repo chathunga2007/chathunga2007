@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#070b18"/>
+    </linearGradient>
+    <linearGradient id="fNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1200" height="150" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 800; }
+    .w { animation: fShift 9s ease-in-out infinite alternate; }
+    @keyframes fShift {
+      0% { transform: translateX(-20px); }
+      100% { transform: translateX(20px); }
+    }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="150" fill="url(#fBg)"/>
+    <g class="w">
+      <path d="M-40 42 Q 260 5, 600 42 T 1240 35 L 1240 0 L -40 0 Z" fill="url(#fWave)"/>
+    </g>
+    <text x="600" y="76" text-anchor="middle" fill="#ffffff" font-size="24" class="s">
+      ✨ THANKS FOR VISITING <tspan fill="url(#fNeon)">CHATHUNGA'S</tspan> UNIVERSE ✨
+    </text>
+    <text x="600" y="108" text-anchor="middle" fill="#94a3b8" font-size="13" class="m">
+      ⭐ Star a repo if it inspired you · 🤝 Let's build something unforgettable together
+    </text>
+    <rect x="1" y="1" width="1198" height="148" rx="15" fill="none" stroke="url(#fNeon)" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+</svg>
