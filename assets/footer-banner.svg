@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 140" width="100%" height="140">
   <defs>
     <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050814"/>
@@ -16,7 +16,7 @@
       <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.22"/>
     </linearGradient>
     <clipPath id="fClip">
-      <rect width="1200" height="150" rx="16"/>
+      <rect width="960" height="140" rx="16"/>
     </clipPath>
   </defs>
   <style>
@@ -29,16 +29,16 @@
     }
   </style>
   <g clip-path="url(#fClip)">
-    <rect width="1200" height="150" fill="url(#fBg)"/>
+    <rect width="960" height="140" fill="url(#fBg)"/>
     <g class="w">
-      <path d="M-40 42 Q 260 5, 600 42 T 1240 35 L 1240 0 L -40 0 Z" fill="url(#fWave)"/>
+      <path d="M-40 40 Q 220 5, 480 40 T 1000 34 L 1000 0 L -40 0 Z" fill="url(#fWave)"/>
     </g>
-    <text x="600" y="76" text-anchor="middle" fill="#ffffff" font-size="24" class="s">
+    <text x="480" y="72" text-anchor="middle" fill="#ffffff" font-size="24" class="s">
       ✨ THANKS FOR VISITING <tspan fill="url(#fNeon)">CHATHUNGA'S</tspan> UNIVERSE ✨
     </text>
-    <text x="600" y="108" text-anchor="middle" fill="#94a3b8" font-size="13" class="m">
+    <text x="480" y="104" text-anchor="middle" fill="#cbd5e1" font-size="13.5" class="m">
       ⭐ Star a repo if it inspired you · 🤝 Let's build something unforgettable together
     </text>
-    <rect x="1" y="1" width="1198" height="148" rx="15" fill="none" stroke="url(#fNeon)" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="1" y="1" width="958" height="138" rx="15" fill="none" stroke="url(#fNeon)" stroke-opacity="0.5" stroke-width="1.6"/>
   </g>
 </svg>
