@@ -23,18 +23,17 @@
 <br/>
 
 <div align="center">
-  <sub>
-    <b>⚡ Quick Jump:</b>&nbsp;
-    <a href="#-identity-terminal">Terminal</a> ·
-    <a href="#-live-deployed-playground">Live Apps</a> ·
-    <a href="#-flagship-systems">Flagships</a> ·
-    <a href="#-mobile-engineering-lab">Mobile</a> ·
-    <a href="#-full-stack-web-desktop--ai-bots">Web &amp; Bots</a> ·
-    <a href="#-tech-arsenal">Tech Stack</a> ·
-    <a href="#-certifications--achievements">Certs</a> ·
-    <a href="#-github-analytics">Analytics</a> ·
-    <a href="#-lets-connect">Connect</a>
-  </sub>
+  <b>⚡ Quick Jump:</b>&nbsp;
+  <a href="#-identity-terminal">Terminal</a> ·
+  <a href="#-live-deployed-playground">Live Apps</a> ·
+  <a href="#-flagship-systems">Flagships</a> ·
+  <a href="#-mobile-engineering-lab">Mobile</a> ·
+  <a href="#-full-stack-web-desktop--ai-bots">Web &amp; Bots</a> ·
+  <a href="#%EF%B8%8F-technical-writing-on-medium">Medium</a> ·
+  <a href="#%EF%B8%8F-tech-arsenal">Tech Stack</a> ·
+  <a href="#-certifications--achievements">Certs</a> ·
+  <a href="#-github-analytics">Analytics</a> ·
+  <a href="#-lets-connect">Connect</a>
 </div>
 
 <br/>
@@ -47,12 +46,12 @@
 
 <table align="center">
 <tr>
-<td width="63%" valign="middle">
+<td width="66%" valign="middle">
   <img src="assets/terminal-identity.svg" width="100%" alt="Chathunga Developer Terminal"/>
 </td>
-<td width="37%" valign="middle" align="center">
+<td width="34%" valign="middle" align="center">
 
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="230px"/>
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="195px"/>
 
 <br/><br/>
 
@@ -60,12 +59,16 @@
   <img src="https://img.shields.io/badge/🌐_Explore_Portfolio-00d4ff?style=for-the-badge&labelColor=0d1117"/>
 </a>
 <br/><br/>
-<a href="mailto:wggachathungabimsara2007@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Contact_Me-a855f7?style=for-the-badge&labelColor=0d1117"/>
+<a href="https://medium.com/@wggachathungabimsara2007" target="_blank">
+  <img src="https://img.shields.io/badge/✍️_Read_My_Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
 </a>
 <br/><br/>
 <a href="https://www.linkedin.com/in/chathunga-bimsara-02a728387/" target="_blank">
   <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<br/><br/>
+<a href="mailto:wggachathungabimsara2007@gmail.com">
+  <img src="https://img.shields.io/badge/📧_Email_Me-a855f7?style=for-the-badge&labelColor=0d1117"/>
 </a>
 
 </td>
@@ -78,7 +81,7 @@
 
 | 🛰️ Current Mission | 🌱 Deep-Diving Into | 🧩 Engineering DNA | 💬 Ask Me About |
 |:---:|:---:|:---:|:---:|
-| Spring Cloud Microservices & Cross-Platform Mobile Apps | Multi-Agent AI (`CrewAI`, `Gemini`, `Groq`) & Real-Time Telematics | <kbd>Clean Arch</kbd> <kbd>Real-Time</kbd> <kbd>Offline-First</kbd> | `Java 21` · `Spring Boot` · `React 19` · `Expo` · `FastAPI` · `PyQt6` |
+| Spring Cloud Microservices &amp; Cross-Platform Mobile Apps | Multi-Agent AI (`CrewAI`, `Gemini`, `Groq`) &amp; Real-Time Telematics | <kbd>Clean Arch</kbd> <kbd>Real-Time</kbd> <kbd>Offline-First</kbd> | `Java 21` · `Spring Boot` · `React 19` · `Expo` · `FastAPI` · `PyQt6` |
 
 </div>
 
@@ -97,7 +100,7 @@
 ## 🛸 Live Deployed Playground
 
 <div align="center">
-  <p><sub>Skip the setup — test my production web &amp; AI builds directly in your browser 👇</sub></p>
+  <p><i>Skip the setup — test my production web &amp; AI builds directly in your browser 👇</i></p>
 
 [![Nexura Portfolio](https://img.shields.io/badge/🌐_Personal_Portfolio-Vercel-00d4ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117)](https://chathunga-bimsara-portfolio-web.vercel.app/)
 [![Route Flow](https://img.shields.io/badge/🚀_Route_Flow_GPS-Live-22c55e?style=for-the-badge&logo=leaflet&logoColor=white&labelColor=0d1117)](https://route-flow-order-tracker-system.vercel.app/)
@@ -119,7 +122,7 @@
 ## 🚀 Flagship Systems
 
 <div align="center">
-  <p><sub>High-complexity, full-lifecycle software engineered across Web, Desktop, Real-Time Streaming &amp; AI</sub></p>
+  <p><i>High-complexity, full-lifecycle software engineered across Web, Desktop, Real-Time Streaming &amp; AI</i></p>
 </div>
 
 <div align="center">
@@ -306,7 +309,7 @@
 ## 📱 Mobile Engineering Lab
 
 <div align="center">
-  <p><sub>Cross-platform iOS &amp; Android apps built with React Native, Expo SDK 58, TypeScript &amp; Firebase</sub></p>
+  <p><i>Cross-platform iOS &amp; Android apps built with React Native, Expo SDK 58, TypeScript &amp; Firebase</i></p>
 
 | App | What It Does | Stack | Repository |
 |:---|:---|:---|:---:|
@@ -365,6 +368,31 @@
   <a href="https://github.com/chathunga2007?tab=repositories">
     <img src="https://img.shields.io/badge/🗂️_Browse_All_68+_Repositories-00d4ff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white"/>
   </a>
+</div>
+
+<br/>
+
+<p align="center">
+  <img src="assets/neon-divider.svg" width="100%" alt="divider"/>
+</p>
+
+## ✍️ Technical Writing on Medium
+
+<div align="center">
+  <p><i>I write deep-dive engineering articles on Backend Architecture, Concurrency &amp; Database Internals</i></p>
+
+| Article | Topics Covered | Published | Read |
+|:---|:---|:---:|:---:|
+| **⚡ Concurrency Without Chaos** | Optimistic vs. Pessimistic Locking strategies in high-throughput systems | Dec 2026 | [Read Article](https://dispatch.jsipe.com/concurrency-without-chaos-optimistic-vs-4a5df968cf3d) |
+| **🛡️ Idempotent REST APIs in Spring Boot** | Preventing duplicate writes &amp; race conditions beyond DB constraints | Dec 2026 | [Read Article](https://medium.com/@wggachathungabimsara2007/idempotent-rest-apis-in-spring-boot-preventing-duplicate-writes-beyond-database-constraints-2d03a99d982b) |
+| **🗄️ Designing Bulletproof MySQL Schemas** | Foreign keys, race conditions &amp; ACID transactions in production | Dec 2026 | [Read Article](https://medium.com/@wggachathungabimsara2007/designing-bulletproof-mysql-schemas-foreign-keys-race-conditions-and-acid-transactions-b2ae9a149036) |
+
+<br/>
+
+<a href="https://medium.com/@wggachathungabimsara2007" target="_blank">
+  <img src="https://img.shields.io/badge/✍️_Follow_Me_On_Medium-@wggachathungabimsara2007-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+
 </div>
 
 <br/>
@@ -523,14 +551,14 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/main/github-metrics.svg" alt="GitHub Metrics" />
+  <img src="assets/activity-graph.svg" width="100%" alt="2026 Repository Velocity & Shipping Activity Graph"/>
 </p>
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chathunga2007&bg_color=0d1117&color=00bfff&line=00bfff&point=ffffff&area=true&area_color=00bfff&hide_border=true&custom_title=Contribution%20Graph" width="95%"/>
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/main/github-metrics.svg" alt="GitHub Metrics" />
+</p>
 
 <br/>
 
@@ -541,6 +569,12 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" />
     <img alt="Snake animation" src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/output/snake.svg" width="100%" />
   </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <p><i>🤖 Powered by Automated GitHub Actions (<code>snake.yml</code> · <code>update-metrics.yml</code> · <code>update-readme.yml</code>) &amp; AI-Assisted Engineering</i></p>
 </div>
 
 <br/>
@@ -557,6 +591,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chathunga%20Bimsara-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chathunga-bimsara-02a728387/)
 [![GitHub](https://img.shields.io/badge/GitHub-chathunga2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chathunga2007)
+[![Medium](https://img.shields.io/badge/Medium-@wggachathungabimsara2007-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@wggachathungabimsara2007)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chathunga-bimsara-portfolio-web.vercel.app/)
 [![YouTube](https://img.shields.io/badge/YouTube-Chathunga%20Bimsara-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@chathungabimsara2007)
 [![Instagram](https://img.shields.io/badge/Instagram-@chathunga200711-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chathunga200711/)
@@ -609,8 +644,7 @@
 </p>
 
 <div align="center">
-  <sub>
-    Crafted with ❤️ by <a href="https://github.com/chathunga2007"><strong>Chathunga Bimsara</strong></a> ·
-    <a href="https://chathunga-bimsara-portfolio-web.vercel.app/">🌐 Portfolio</a> · Last Updated: December 2026
-  </sub>
+  Crafted with ❤️ by <a href="https://github.com/chathunga2007"><strong>Chathunga Bimsara</strong></a> ·
+  <a href="https://chathunga-bimsara-portfolio-web.vercel.app/">🌐 Portfolio</a> ·
+  <a href="https://medium.com/@wggachathungabimsara2007">✍️ Medium</a> · Last Updated: December 2026
 </div>
