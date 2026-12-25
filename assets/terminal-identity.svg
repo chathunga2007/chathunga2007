@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 355" width="100%" height="355">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect width="720" height="355" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 13px; }
+    .b { font-weight: 700; }
+    .blink { animation: cur 1s steps(2, start) infinite; }
+    .pulse { animation: glowDot 2.2s ease-in-out infinite; }
+    @keyframes cur { to { visibility: hidden; } }
+    @keyframes glowDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <rect width="720" height="355" fill="#0b101b"/>
+    <!-- Title bar -->
+    <rect width="720" height="36" fill="#111827"/>
+    <circle cx="22" cy="18" r="6" fill="#ef4444"/>
+    <circle cx="42" cy="18" r="6" fill="#f59e0b"/>
+    <circle cx="62" cy="18" r="6" fill="#22c55e"/>
+    <text x="360" y="22" text-anchor="middle" fill="#94a3b8" font-size="12" class="m">chathunga@ijse-workspace: ~/profile</text>
+    <circle class="pulse" cx="655" cy="18" r="4" fill="#22c55e"/>
+    <text x="666" y="22" fill="#4ade80" font-size="11" class="m">LIVE</text>
+
+    <!-- Command 1 -->
+    <text x="22" y="66" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#e2e8f0">cat developer.json</tspan></text>
+    <text x="22" y="90" class="m" fill="#64748b">{</text>
+    <text x="38" y="112" class="m"><tspan fill="#7dd3fc">"name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Chathunga Bimsara (Chathuwa)"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="134" class="m"><tspan fill="#7dd3fc">"location"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"Galle, Sri Lanka 🇱🇰"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="156" class="m"><tspan fill="#7dd3fc">"education"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde047">"IJSE — Institute of Software Engineering"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="178" class="m"><tspan fill="#7dd3fc">"focus"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#4ade80">"Microservices"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"React 19"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"Expo"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#4ade80">"AI Agents"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="38" y="200" class="m"><tspan fill="#7dd3fc">"superpowers"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c084fc">"Full-Stack Systems"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"Desktop Apps"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c084fc">"Bots"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="38" y="222" class="m"><tspan fill="#7dd3fc">"githubImpact"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#38bdf8">"68+ Public Repos • 138+ Stars • 5 Badges"</tspan></text>
+    <text x="22" y="244" class="m" fill="#64748b">}</text>
+
+    <!-- Command 2 -->
+    <text x="22" y="278" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan> <tspan fill="#e2e8f0">echo $MOTTO</tspan></text>
+    <text x="22" y="302" class="m" fill="#00d4ff">"Code • Create • Inspire • Ship Real-World Software 🚀"</text>
+
+    <!-- Cursor -->
+    <text x="22" y="332" class="m"><tspan fill="#22c55e" class="b">➜</tspan> <tspan fill="#38bdf8" class="b">~</tspan></text>
+    <rect class="blink" x="58" y="319" width="9" height="16" fill="#00d4ff"/>
+
+    <rect x="1" y="1" width="718" height="353" rx="13" fill="none" stroke="url(#termBorder)" stroke-width="1.5"/>
+  </g>
+</svg>
