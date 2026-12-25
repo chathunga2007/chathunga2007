@@ -1,147 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 125" width="100%" height="125">
   <defs>
-    <linearGradient id="tmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="taBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050814"/>
       <stop offset="100%" stop-color="#0a1022"/>
     </linearGradient>
-    <radialGradient id="tmOrb1" cx="50%" cy="50%" r="50%">
+    <radialGradient id="taOrb1" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="tmOrb2" cx="50%" cy="50%" r="50%">
+    <radialGradient id="taOrb2" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="tmOrb3" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="tmGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="taGlass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
-    <linearGradient id="tmPill" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="taCard" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
-    <linearGradient id="tmRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.42"/>
+    <linearGradient id="taRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.44"/>
     </linearGradient>
-    <filter id="tmBlur" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="32"/>
+    <filter id="taBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
     </filter>
-    <clipPath id="tmClip"><rect width="960" height="320" rx="18"/></clipPath>
+    <clipPath id="taClip"><rect width="960" height="125" rx="16"/></clipPath>
   </defs>
   <style>
     .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
     .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   </style>
-  <g clip-path="url(#tmClip)">
-    <rect width="960" height="320" fill="url(#tmBg)"/>
-    <g filter="url(#tmBlur)">
-      <circle cx="180" cy="80" r="160" fill="url(#tmOrb1)"/>
-      <circle cx="780" cy="95" r="160" fill="url(#tmOrb2)"/>
-      <circle cx="480" cy="260" r="150" fill="url(#tmOrb3)"/>
+  <g clip-path="url(#taClip)">
+    <rect width="960" height="125" fill="url(#taBg)"/>
+    <g filter="url(#taBlur)">
+      <circle cx="200" cy="60" r="130" fill="url(#taOrb1)"/>
+      <circle cx="760" cy="65" r="130" fill="url(#taOrb2)"/>
     </g>
 
-    <!-- Quadrant 1: Languages -->
-    <rect x="10" y="10" width="464" height="144" rx="16" fill="url(#tmGlass)" stroke="url(#tmRim)" stroke-width="1.3"/>
-    <line x1="28" y1="11" x2="456" y2="11" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-    <text x="28" y="38" fill="#fbbf24" font-size="13" font-weight="700" class="m">⚡ CORE LANGUAGES</text>
-    <g transform="translate(28, 52)">
-      <rect x="0" y="0" width="84" height="28" rx="8" fill="url(#tmPill)" stroke="#f97316" stroke-opacity="0.5"/>
-      <text x="42" y="18" text-anchor="middle" fill="#fdba74" font-size="11.5" class="m">Java 21</text>
-      <rect x="92" y="0" width="102" height="28" rx="8" fill="url(#tmPill)" stroke="#3178c6" stroke-opacity="0.6"/>
-      <text x="143" y="18" text-anchor="middle" fill="#93c5fd" font-size="11.5" class="m">TypeScript</text>
-      <rect x="202" y="0" width="102" height="28" rx="8" fill="url(#tmPill)" stroke="#facc15" stroke-opacity="0.5"/>
-      <text x="253" y="18" text-anchor="middle" fill="#fde047" font-size="11.5" class="m">JavaScript</text>
-      <rect x="312" y="0" width="82" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="353" y="18" text-anchor="middle" fill="#7dd3fc" font-size="11.5" class="m">Python</text>
+    <rect x="8" y="8" width="944" height="109" rx="14" fill="url(#taGlass)" stroke="url(#taRim)" stroke-width="1.3"/>
+    <line x1="26" y1="9" x2="934" y2="9" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
 
-      <rect x="0" y="38" width="72" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <text x="36" y="56" text-anchor="middle" fill="#bae6fd" font-size="11.5" class="m">Dart</text>
-      <rect x="80" y="38" width="82" height="28" rx="8" fill="url(#tmPill)" stroke="#60a5fa" stroke-opacity="0.45"/>
-      <text x="121" y="56" text-anchor="middle" fill="#bfdbfe" font-size="11.5" class="m">C / C++</text>
-      <rect x="170" y="38" width="68" height="28" rx="8" fill="url(#tmPill)" stroke="#818cf8" stroke-opacity="0.45"/>
-      <text x="204" y="56" text-anchor="middle" fill="#c7d2fe" font-size="11.5" class="m">PHP</text>
-      <rect x="246" y="38" width="76" height="28" rx="8" fill="url(#tmPill)" stroke="#f87171" stroke-opacity="0.45"/>
-      <text x="284" y="56" text-anchor="middle" fill="#fecaca" font-size="11.5" class="m">Scala</text>
-      <rect x="330" y="38" width="64" height="28" rx="8" fill="url(#tmPill)" stroke="#22c55e" stroke-opacity="0.45"/>
-      <text x="362" y="56" text-anchor="middle" fill="#bbf7d0" font-size="11.5" class="m">SQL</text>
-    </g>
+    <!-- 4 Glass Pillar Cards with Vector Icons -->
+    <g transform="translate(22, 22)">
+      <!-- 1: Languages -->
+      <rect x="0" y="0" width="218" height="81" rx="11" fill="url(#taCard)" stroke="#ffffff" stroke-opacity="0.16"/>
+      <path d="M 19 20 L 14 25 L 19 30 M 28 20 L 33 25 L 28 30 M 25 18 L 22 32" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="42" y="29" fill="#fbbf24" font-size="13" font-weight="700" class="s">Languages</text>
+      <text x="14" y="51" fill="#e2e8f0" font-size="11.5" class="m">Java · TS · JS · Python</text>
+      <text x="14" y="68" fill="#94a3b8" font-size="10.5" class="m">Dart · C/C++ · PHP · Scala</text>
 
-    <!-- Quadrant 2: Frontend, Mobile & Desktop -->
-    <rect x="486" y="10" width="464" height="144" rx="16" fill="url(#tmGlass)" stroke="url(#tmRim)" stroke-width="1.3"/>
-    <line x1="504" y1="11" x2="932" y2="11" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-    <text x="506" y="38" fill="#38bdf8" font-size="13" font-weight="700" class="m">🌐 FRONTEND, MOBILE &amp; DESKTOP</text>
-    <g transform="translate(506, 52)">
-      <rect x="0" y="0" width="90" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="45" y="18" text-anchor="middle" fill="#7dd3fc" font-size="11.5" class="m">React 19</text>
-      <rect x="98" y="0" width="114" height="28" rx="8" fill="url(#tmPill)" stroke="#00d4ff" stroke-opacity="0.5"/>
-      <text x="155" y="18" text-anchor="middle" fill="#bae6fd" font-size="11.5" class="m">React Native</text>
-      <rect x="220" y="0" width="102" height="28" rx="8" fill="url(#tmPill)" stroke="#a855f7" stroke-opacity="0.5"/>
-      <text x="271" y="18" text-anchor="middle" fill="#e9d5ff" font-size="11.5" class="m">Expo SDK 58</text>
-      <rect x="330" y="0" width="96" height="28" rx="8" fill="url(#tmPill)" stroke="#06b6d4" stroke-opacity="0.5"/>
-      <text x="378" y="18" text-anchor="middle" fill="#a5f3fc" font-size="11.5" class="m">Tailwind</text>
+      <!-- 2: Frontend & Mobile -->
+      <rect x="232" y="0" width="218" height="81" rx="11" fill="url(#taCard)" stroke="#ffffff" stroke-opacity="0.16"/>
+      <rect x="246" y="18" width="16" height="12" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.7"/>
+      <line x1="250" y1="33" x2="258" y2="33" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="272" y="29" fill="#38bdf8" font-size="13" font-weight="700" class="s">UI &amp; Mobile</text>
+      <text x="246" y="51" fill="#e2e8f0" font-size="11.5" class="m">React 19 · Expo · RN</text>
+      <text x="246" y="68" fill="#94a3b8" font-size="10.5" class="m">Flutter · PyQt6 · JavaFX</text>
 
-      <rect x="0" y="38" width="132" height="28" rx="8" fill="url(#tmPill)" stroke="#4ade80" stroke-opacity="0.5"/>
-      <text x="66" y="56" text-anchor="middle" fill="#bbf7d0" font-size="11.5" class="m">PyQt6 / PySide6</text>
-      <rect x="140" y="38" width="84" height="28" rx="8" fill="url(#tmPill)" stroke="#60a5fa" stroke-opacity="0.5"/>
-      <text x="182" y="56" text-anchor="middle" fill="#bfdbfe" font-size="11.5" class="m">Flutter</text>
-      <rect x="232" y="38" width="82" height="28" rx="8" fill="url(#tmPill)" stroke="#f97316" stroke-opacity="0.5"/>
-      <text x="273" y="56" text-anchor="middle" fill="#fed7aa" font-size="11.5" class="m">JavaFX</text>
-      <rect x="322" y="38" width="104" height="28" rx="8" fill="url(#tmPill)" stroke="#c084fc" stroke-opacity="0.5"/>
-      <text x="374" y="56" text-anchor="middle" fill="#f3e8ff" font-size="11.5" class="m">Vite / Motion</text>
-    </g>
+      <!-- 3: Backend & AI -->
+      <rect x="464" y="0" width="218" height="81" rx="11" fill="url(#taCard)" stroke="#ffffff" stroke-opacity="0.16"/>
+      <path d="M 484 17 L 486 23 L 492 25 L 486 27 L 484 33 L 482 27 L 476 25 L 482 23 Z" fill="#c084fc"/>
+      <text x="500" y="29" fill="#c084fc" font-size="13" font-weight="700" class="s">Backend &amp; AI</text>
+      <text x="478" y="51" fill="#e2e8f0" font-size="11.5" class="m">Spring 4 · FastAPI · WS</text>
+      <text x="478" y="68" fill="#94a3b8" font-size="10.5" class="m">CrewAI · Gemini · Groq</text>
 
-    <!-- Quadrant 3: Backend & AI Systems -->
-    <rect x="10" y="166" width="464" height="144" rx="16" fill="url(#tmGlass)" stroke="url(#tmRim)" stroke-width="1.3"/>
-    <line x1="28" y1="167" x2="456" y2="167" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-    <text x="28" y="194" fill="#c084fc" font-size="13" font-weight="700" class="m">⚙️ BACKEND, REAL-TIME &amp; AI</text>
-    <g transform="translate(28, 208)">
-      <rect x="0" y="0" width="124" height="28" rx="8" fill="url(#tmPill)" stroke="#22c55e" stroke-opacity="0.55"/>
-      <text x="62" y="18" text-anchor="middle" fill="#bbf7d0" font-size="11.5" class="m">Spring Boot 4</text>
-      <rect x="132" y="0" width="86" height="28" rx="8" fill="url(#tmPill)" stroke="#14b8a6" stroke-opacity="0.55"/>
-      <text x="175" y="18" text-anchor="middle" fill="#99f6e4" font-size="11.5" class="m">FastAPI</text>
-      <rect x="226" y="0" width="108" height="28" rx="8" fill="url(#tmPill)" stroke="#4ade80" stroke-opacity="0.5"/>
-      <text x="280" y="18" text-anchor="middle" fill="#dcfce7" font-size="11.5" class="m">Node / Express</text>
-      <rect x="342" y="0" width="84" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="384" y="18" text-anchor="middle" fill="#bae6fd" font-size="11.5" class="m">STOMP WS</text>
-
-      <rect x="0" y="38" width="108" height="28" rx="8" fill="url(#tmPill)" stroke="#a855f7" stroke-opacity="0.55"/>
-      <text x="54" y="56" text-anchor="middle" fill="#e9d5ff" font-size="11.5" class="m">Gemini AI</text>
-      <rect x="116" y="38" width="82" height="28" rx="8" fill="url(#tmPill)" stroke="#ec4899" stroke-opacity="0.55"/>
-      <text x="157" y="56" text-anchor="middle" fill="#fbcfe8" font-size="11.5" class="m">CrewAI</text>
-      <rect x="206" y="38" width="104" height="28" rx="8" fill="url(#tmPill)" stroke="#f97316" stroke-opacity="0.55"/>
-      <text x="258" y="56" text-anchor="middle" fill="#fed7aa" font-size="11.5" class="m">Groq LLaMA</text>
-      <rect x="318" y="38" width="108" height="28" rx="8" fill="url(#tmPill)" stroke="#ef4444" stroke-opacity="0.5"/>
-      <text x="372" y="56" text-anchor="middle" fill="#fecaca" font-size="11.5" class="m">Streamlit</text>
-    </g>
-
-    <!-- Quadrant 4: Databases, Cloud & DevOps -->
-    <rect x="486" y="166" width="464" height="144" rx="16" fill="url(#tmGlass)" stroke="url(#tmRim)" stroke-width="1.3"/>
-    <line x1="504" y1="167" x2="932" y2="167" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-    <text x="506" y="194" fill="#4ade80" font-size="13" font-weight="700" class="m">🗄️ DATABASES, CLOUD &amp; DEVOPS</text>
-    <g transform="translate(506, 208)">
-      <rect x="0" y="0" width="76" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="38" y="18" text-anchor="middle" fill="#bae6fd" font-size="11.5" class="m">MySQL</text>
-      <rect x="84" y="0" width="88" height="28" rx="8" fill="url(#tmPill)" stroke="#22c55e" stroke-opacity="0.5"/>
-      <text x="128" y="18" text-anchor="middle" fill="#bbf7d0" font-size="11.5" class="m">MongoDB</text>
-      <rect x="180" y="0" width="96" height="28" rx="8" fill="url(#tmPill)" stroke="#facc15" stroke-opacity="0.5"/>
-      <text x="228" y="18" text-anchor="middle" fill="#fef08a" font-size="11.5" class="m">Firestore</text>
-      <rect x="284" y="0" width="94" height="28" rx="8" fill="url(#tmPill)" stroke="#3ecf8e" stroke-opacity="0.5"/>
-      <text x="331" y="18" text-anchor="middle" fill="#a7f3d0" font-size="11.5" class="m">Supabase</text>
-
-      <rect x="0" y="38" width="84" height="28" rx="8" fill="url(#tmPill)" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="42" y="56" text-anchor="middle" fill="#bae6fd" font-size="11.5" class="m">Docker</text>
-      <rect x="92" y="38" width="124" height="28" rx="8" fill="url(#tmPill)" stroke="#a855f7" stroke-opacity="0.5"/>
-      <text x="154" y="56" text-anchor="middle" fill="#e9d5ff" font-size="11.5" class="m">Vercel / Fly.io</text>
-      <rect x="224" y="38" width="102" height="28" rx="8" fill="url(#tmPill)" stroke="#fb923c" stroke-opacity="0.5"/>
-      <text x="275" y="56" text-anchor="middle" fill="#fed7aa" font-size="11.5" class="m">Hibernate</text>
-      <rect x="334" y="38" width="92" height="28" rx="8" fill="url(#tmPill)" stroke="#ffffff" stroke-opacity="0.3"/>
-      <text x="380" y="56" text-anchor="middle" fill="#e2e8f0" font-size="11.5" class="m">Git / Linux</text>
+      <!-- 4: Data & Cloud -->
+      <rect x="696" y="0" width="218" height="81" rx="11" fill="url(#taCard)" stroke="#ffffff" stroke-opacity="0.16"/>
+      <ellipse cx="716" cy="21" rx="7" ry="3" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+      <path d="M 709 21 V 30 C 709 32 723 32 723 30 V 21" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+      <text x="732" y="29" fill="#4ade80" font-size="13" font-weight="700" class="s">Data &amp; Cloud</text>
+      <text x="710" y="51" fill="#e2e8f0" font-size="11.5" class="m">MySQL · Mongo · Firebase</text>
+      <text x="710" y="68" fill="#94a3b8" font-size="10.5" class="m">Docker · Supabase · Linux</text>
     </g>
   </g>
 </svg>
