@@ -1,44 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 140" width="100%" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" height="170">
   <defs>
     <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050814"/>
-      <stop offset="50%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#070b18"/>
+      <stop offset="50%" stop-color="#090f20"/>
+      <stop offset="100%" stop-color="#070a18"/>
+    </linearGradient>
+    <radialGradient id="fOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
     <linearGradient id="fNeon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00d4ff"/>
-      <stop offset="50%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#a855f7"/>
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="fRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
     </linearGradient>
     <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.22"/>
       <stop offset="50%" stop-color="#a855f7" stop-opacity="0.2"/>
       <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.22"/>
     </linearGradient>
+    <linearGradient id="fSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
     <clipPath id="fClip">
-      <rect width="960" height="140" rx="16"/>
+      <rect width="1200" height="170" rx="18"/>
     </clipPath>
   </defs>
   <style>
     .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
     .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 800; }
     .w { animation: fShift 9s ease-in-out infinite alternate; }
+    .sheen { animation: sweep 8s ease-in-out infinite; }
     @keyframes fShift {
       0% { transform: translateX(-20px); }
       100% { transform: translateX(20px); }
     }
+    @keyframes sweep {
+      0% { transform: translateX(-1250px); }
+      45%, 100% { transform: translateX(1300px); }
+    }
   </style>
   <g clip-path="url(#fClip)">
-    <rect width="960" height="140" fill="url(#fBg)"/>
-    <g class="w">
-      <path d="M-40 40 Q 220 5, 480 40 T 1000 34 L 1000 0 L -40 0 Z" fill="url(#fWave)"/>
+    <rect width="1200" height="170" fill="url(#fBg)"/>
+    <g filter="url(#fBlur)">
+      <circle cx="260" cy="85" r="140" fill="url(#fOrb1)"/>
+      <circle cx="940" cy="85" r="140" fill="url(#fOrb2)"/>
     </g>
-    <text x="480" y="72" text-anchor="middle" fill="#ffffff" font-size="24" class="s">
+    <g class="w">
+      <path d="M-40 46 Q 260 6, 600 46 T 1240 38 L 1240 0 L -40 0 Z" fill="url(#fWave)"/>
+    </g>
+
+    <!-- Frosted Glass Card -->
+    <rect x="12" y="12" width="1176" height="146" rx="16" fill="url(#fGlass)" stroke="url(#fRim)" stroke-width="1.4"/>
+    <line x1="34" y1="13" x2="1166" y2="13" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
+
+    <text x="600" y="78" text-anchor="middle" fill="#ffffff" font-size="25" class="s">
       ✨ THANKS FOR VISITING <tspan fill="url(#fNeon)">CHATHUNGA'S</tspan> UNIVERSE ✨
     </text>
-    <text x="480" y="104" text-anchor="middle" fill="#cbd5e1" font-size="13.5" class="m">
-      ⭐ Star a repo if it inspired you · 🤝 Let's build something unforgettable together
+    <text x="600" y="112" text-anchor="middle" fill="#cbd5e1" font-size="13.5" class="m">
+      ⭐ Star a repo if it inspired you · 🤝 Let's architect something unforgettable together
     </text>
-    <rect x="1" y="1" width="958" height="138" rx="15" fill="none" stroke="url(#fNeon)" stroke-opacity="0.5" stroke-width="1.6"/>
+
+    <polygon class="sheen" points="-140,0 60,0 -120,170 -320,170" fill="url(#fSheen)"/>
   </g>
 </svg>
