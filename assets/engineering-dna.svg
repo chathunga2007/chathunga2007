@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 235" width="100%" height="235">
+  <defs>
+    <linearGradient id="dnaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1323"/>
+    </linearGradient>
+    <linearGradient id="dnaBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="dnaClip">
+      <rect width="1200" height="235" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .m { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .grow {
+      transform-origin: left center;
+      animation: barGrow 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .pulseLine {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      animation: trace 3.5s linear infinite;
+    }
+    @keyframes barGrow {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: -240; }
+    }
+  </style>
+
+  <g clip-path="url(#dnaClip)">
+    <rect width="1200" height="235" fill="url(#dnaBg)"/>
+
+    <!-- Header -->
+    <text x="34" y="38" fill="#00d4ff" font-size="14" font-weight="700" class="m">⚡ ENGINEERING TELEMETRY // VERIFIED ACROSS 68 PUBLIC REPOSITORIES</text>
+    <path class="pulseLine" d="M 960 34 L 1030 34 L 1042 22 L 1054 44 L 1066 28 L 1076 34 L 1166 34" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Left Section: Language Distribution by Repo Count (64 language-tagged repos) -->
+    <text x="34" y="72" fill="#94a3b8" font-size="12" class="m">PRIMARY REPOSITORY LANGUAGES (64 TAGGED REPOS)</text>
+
+    <!-- Multi-segment bar (total width 620px) -->
+    <rect x="34" y="84" width="620" height="16" rx="8" fill="#1e293b"/>
+    <g class="grow">
+      <!-- Java 24/64 = 232px -->
+      <rect x="34" y="84" width="232" height="16" rx="8" fill="#f97316"/>
+      <!-- TypeScript 12/64 = 116px -->
+      <rect x="262" y="84" width="120" height="16" fill="#3178c6"/>
+      <!-- JavaScript 11/64 = 107px -->
+      <rect x="382" y="84" width="107" height="16" fill="#facc15"/>
+      <!-- HTML/CSS 11/64 = 107px -->
+      <rect x="489" y="84" width="107" height="16" fill="#06b6d4"/>
+      <!-- Python/Jupyter 6/64 = 58px -->
+      <rect x="596" y="84" width="58" height="16" rx="8" fill="#22c55e"/>
+    </g>
+
+    <!-- Legend Row 1 -->
+    <circle cx="42" cy="126" r="5" fill="#f97316"/>
+    <text x="54" y="130" fill="#e2e8f0" font-size="12.5" class="m">Java <tspan fill="#94a3b8">(24 repos · 37.5%)</tspan></text>
+
+    <circle cx="268" cy="126" r="5" fill="#3178c6"/>
+    <text x="280" y="130" fill="#e2e8f0" font-size="12.5" class="m">TypeScript <tspan fill="#94a3b8">(12 · 18.8%)</tspan></text>
+
+    <circle cx="485" cy="126" r="5" fill="#facc15"/>
+    <text x="497" y="130" fill="#e2e8f0" font-size="12.5" class="m">JavaScript <tspan fill="#94a3b8">(11 · 17.2%)</tspan></text>
+
+    <!-- Legend Row 2 -->
+    <circle cx="42" cy="154" r="5" fill="#06b6d4"/>
+    <text x="54" y="158" fill="#e2e8f0" font-size="12.5" class="m">HTML &amp; CSS <tspan fill="#94a3b8">(11 repos · 17.2%)</tspan></text>
+
+    <circle cx="268" cy="154" r="5" fill="#22c55e"/>
+    <text x="280" y="158" fill="#e2e8f0" font-size="12.5" class="m">Python &amp; Jupyter <tspan fill="#94a3b8">(6 repos · 9.4%)</tspan></text>
+
+    <!-- Domain Highlights Strip -->
+    <text x="34" y="196" fill="#64748b" font-size="12" class="m">DOMAINS: <tspan fill="#38bdf8">Spring Boot &amp; Microservices</tspan> · <tspan fill="#c084fc">React &amp; Expo Mobile</tspan> · <tspan fill="#4ade80">FastAPI, PyQt6 &amp; AI Agents</tspan></text>
+
+    <!-- Right Section: 4 Stat Cards -->
+    <g transform="translate(690, 62)">
+      <rect x="0" y="0" width="225" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
+      <text x="18" y="28" fill="#00d4ff" font-size="24" font-weight="800" class="s">68+</text>
+      <text x="18" y="50" fill="#94a3b8" font-size="12" class="m">PUBLIC REPOSITORIES</text>
+
+      <rect x="245" y="0" width="225" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
+      <text x="263" y="28" fill="#facc15" font-size="24" font-weight="800" class="s">138+</text>
+      <text x="263" y="50" fill="#94a3b8" font-size="12" class="m">GITHUB STARS EARNED</text>
+
+      <rect x="0" y="82" width="225" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
+      <text x="18" y="110" fill="#c084fc" font-size="24" font-weight="800" class="s">6+ Live</text>
+      <text x="18" y="132" fill="#94a3b8" font-size="12" class="m">DEPLOYED WEB &amp; AI APPS</text>
+
+      <rect x="245" y="82" width="225" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
+      <text x="263" y="110" fill="#4ade80" font-size="24" font-weight="800" class="s">5 Badges</text>
+      <text x="263" y="132" fill="#94a3b8" font-size="12" class="m">GITHUB ACHIEVEMENTS</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="233" rx="15" fill="none" stroke="url(#dnaBorder)" stroke-width="1.5"/>
+  </g>
+</svg>
