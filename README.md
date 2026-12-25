@@ -3,7 +3,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-  <img src="assets/hero-banner.svg?v=3" alt="Chathunga Bimsara — Full-Stack Engineer, Mobile & Desktop Architect, AI Builder" width="100%"/>
+  <img src="assets/hero-banner.svg?v=4" alt="Chathunga Bimsara — Full-Stack Engineer, Mobile & Desktop Architect, AI Builder" width="100%"/>
 </p>
 
 <div align="center">
@@ -27,11 +27,11 @@
 <div align="center">
   <a href="#%EF%B8%8F-identity-command-center"><kbd>🖥️ Identity</kbd></a>&nbsp;
   <a href="#-live-deployed-playground"><kbd>🛸 Live Apps</kbd></a>&nbsp;
-  <a href="#-flagship-systems-bento-grid"><kbd>🚀 Flagships</kbd></a>&nbsp;
+  <a href="#-flagship-systems"><kbd>🚀 Flagships</kbd></a>&nbsp;
   <a href="#-mobile-engineering-lab"><kbd>📱 Mobile</kbd></a>&nbsp;
   <a href="#-full-stack-web-desktop--ai-bots"><kbd>🌐 Web &amp; Bots</kbd></a>&nbsp;
   <a href="#%EF%B8%8F-technical-writing-on-medium"><kbd>✍️ Medium</kbd></a>&nbsp;
-  <a href="#%EF%B8%8F-frosted-tech-arsenal"><kbd>🛠️ Tech Matrix</kbd></a>&nbsp;
+  <a href="#%EF%B8%8F-frosted-tech-arsenal"><kbd>🛠️ Tech Arsenal</kbd></a>&nbsp;
   <a href="#-certifications--achievements"><kbd>🏆 Certs</kbd></a>&nbsp;
   <a href="#-github-analytics"><kbd>📊 Analytics</kbd></a>&nbsp;
   <a href="#-lets-connect"><kbd>🤝 Connect</kbd></a>
@@ -47,27 +47,27 @@
 
 <table align="center">
 <tr>
-<td width="64%" valign="middle">
+<td width="63%" valign="middle">
   <img src="assets/terminal-identity.svg?v=3" width="100%" alt="Chathunga Developer Glass Terminal"/>
 </td>
-<td width="36%" valign="middle" align="center">
+<td width="37%" valign="middle" align="center">
 
-<img src="assets/identity-radar-glass.svg?v=1" width="100%" alt="Chathunga Live Telemetry Radar"/>
+<img src="assets/identity-radar-glass.svg?v=3" width="100%" alt="Chathunga Live Profile Telemetry"/>
 
 <br/>
 
 <a href="https://chathunga-bimsara-portfolio-web.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Explore_Portfolio-38bdf8?style=for-the-badge&labelColor=070b14"/>
+  <img src="https://img.shields.io/badge/Portfolio-Live-38bdf8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=070b14"/>
 </a>
 <a href="https://medium.com/@wggachathungabimsara2007" target="_blank">
-  <img src="https://img.shields.io/badge/✍️_Medium_Articles-070b14?style=for-the-badge&logo=medium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Medium-Articles-a855f7?style=for-the-badge&logo=medium&logoColor=white&labelColor=070b14"/>
 </a>
 <br/>
 <a href="https://www.linkedin.com/in/chathunga-bimsara-02a728387/" target="_blank">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070b14"/>
 </a>
 <a href="mailto:wggachathungabimsara2007@gmail.com?subject=Project%20Collaboration">
-  <img src="https://img.shields.io/badge/📧_Ping_Me-a855f7?style=for-the-badge&labelColor=070b14"/>
+  <img src="https://img.shields.io/badge/Email-Ping_Me-22c55e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070b14"/>
 </a>
 
 </td>
@@ -75,7 +75,7 @@
 </table>
 
 <p align="center">
-  <img src="assets/now-building-glass.svg?v=1" width="100%" alt="Active Build Radar & Engineering Principles"/>
+  <img src="assets/now-building-glass.svg?v=3" width="100%" alt="Active Build Radar & Engineering Principles"/>
 </p>
 
 <p align="center">
@@ -108,74 +108,156 @@
   <img src="assets/neon-divider.svg?v=3" width="100%" alt="divider"/>
 </p>
 
-## 🚀 Flagship Systems Bento Grid
+## 🚀 Flagship Systems
 
 <div align="center">
-  <p><i>Click any frosted glass card to jump straight to the live system or source repository</i></p>
+  <p><i>High-complexity production builds across Distributed Web, LAN Mesh, 4K Streaming, GPS Telematics &amp; AI</i></p>
 
 <table>
+
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Backend" target="_blank">
-    <img src="assets/card-nexura.svg?v=1" width="100%" alt="Nexura Cinemas Booking System"/>
+    <img src="assets/card-nexura.svg?v=2" width="100%" alt="Nexura Cinemas Engine"/>
   </a>
-  <br/>
-  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Frontend" target="_blank"><kbd>⚛️ Frontend (React 19)</kbd></a> ·
-  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Backend" target="_blank"><kbd>☕ Backend (Spring Boot 4)</kbd></a>
+  <br/><br/>
+  <p>
+    Enterprise cinema booking platform with curved interactive seat maps, real-time <b>STOMP WebSocket</b> seat locking, snack pre-orders, QR passes, <b>PayHere</b> checkout &amp; <b>Groq LLaMA 3.3</b> AI concierge.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+    <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Groq_AI-F55036?style=flat-square"/>
+  </p>
+  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Frontend" target="_blank">
+    <img src="https://img.shields.io/badge/Frontend_Repo-React_19-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
+  <a href="https://github.com/chathunga2007/Nexura-Cinemas-Booking-System-Backend" target="_blank">
+    <img src="https://img.shields.io/badge/Backend_Repo-Spring_4-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
-<td width="50%" align="center" valign="top">
+
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/chathunga2007/AirBridge-Cross-Platform-File-Sharing-and-Universal-Clipboard-App" target="_blank">
-    <img src="assets/card-airbridge.svg?v=1" width="100%" alt="AirBridge Universal File & Clipboard Sync"/>
+    <img src="assets/card-airbridge.svg?v=2" width="100%" alt="AirBridge Universal Sync"/>
   </a>
-  <br/>
-  <a href="https://github.com/chathunga2007/AirBridge-Cross-Platform-File-Sharing-and-Universal-Clipboard-App" target="_blank"><kbd>⚡ Source &amp; Windows Installer</kbd></a>
+  <br/><br/>
+  <p>
+    Zero-config local <b>AirDrop alternative</b> &amp; bidirectional universal clipboard syncing <b>Windows, iOS &amp; Android</b> over LAN at blazing speed — complete with a native <b>PySide6</b> UI &amp; Windows installer.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+    <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Inno_Setup-0078D4?style=flat-square"/>
+  </p>
+  <a href="https://github.com/chathunga2007/AirBridge-Cross-Platform-File-Sharing-and-Universal-Clipboard-App" target="_blank">
+    <img src="https://img.shields.io/badge/View_Repository-⭐_3_Stars-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
 </tr>
 
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top" align="center">
   <a href="https://cbx-stream-social-media-downloder.vercel.app/" target="_blank">
-    <img src="assets/card-cbxstream.svg?v=1" width="100%" alt="CBX Stream 4K Media Engine"/>
+    <img src="assets/card-cbxstream.svg?v=2" width="100%" alt="CBX Stream Engine"/>
   </a>
-  <br/>
-  <a href="https://cbx-stream-social-media-downloder.vercel.app/" target="_blank"><kbd>🔗 Live App</kbd></a> ·
-  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Frontend" target="_blank"><kbd>FE Repo</kbd></a> ·
-  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Backend" target="_blank"><kbd>BE Repo</kbd></a>
+  <br/><br/>
+  <p>
+    Chameleon glassmorphic universal media downloader &amp; <b>4K DASH</b> streaming engine with studio MP3 transcoding, live WebSocket progress telemetry, PO Token bypass, <b>Docker</b> &amp; <b>Fly.io</b> hosting.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+    <img src="https://img.shields.io/badge/yt--dlp_&_FFmpeg-007808?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Fly.io-24175B?style=flat-square"/>
+  </p>
+  <a href="https://cbx-stream-social-media-downloder.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_App-Launch-a855f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=070b14"/>
+  </a>
+  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Frontend" target="_blank">
+    <img src="https://img.shields.io/badge/FE_Repo-GitHub-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
+  <a href="https://github.com/chathunga2007/CBX-Stream-All-In-One-Universal-Social-Media-Downloader-Backend" target="_blank">
+    <img src="https://img.shields.io/badge/BE_Repo-GitHub-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
-<td width="50%" align="center" valign="top">
+
+<td width="50%" valign="top" align="center">
   <a href="https://route-flow-order-tracker-system.vercel.app/" target="_blank">
-    <img src="assets/card-routeflow.svg?v=1" width="100%" alt="Route Flow GPS Telematics"/>
+    <img src="assets/card-routeflow.svg?v=2" width="100%" alt="Route Flow Telematics"/>
   </a>
-  <br/>
-  <a href="https://route-flow-order-tracker-system.vercel.app/" target="_blank"><kbd>🔗 Live Demo</kbd></a> ·
-  <a href="https://github.com/chathunga2007/Route-Flow-Order-Tracker-System" target="_blank"><kbd>⭐ Source Code</kbd></a>
+  <br/><br/>
+  <p>
+    Real-time order tracking &amp; fleet telematics platform featuring live <b>Leaflet GPS</b> telemetry, an <b>AI Voice Copilot</b>, an interactive <b>3D Driver Cockpit POV</b>, and a Vendor Dispatch Hub via Firestore.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+    <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  </p>
+  <a href="https://route-flow-order-tracker-system.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Launch-22c55e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=070b14"/>
+  </a>
+  <a href="https://github.com/chathunga2007/Route-Flow-Order-Tracker-System" target="_blank">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
 </tr>
 
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top" align="center">
   <a href="https://ai-code-review-agent-sjaeqjk9hrsikosd36hyo3.streamlit.app/" target="_blank">
-    <img src="assets/card-aicodereview.svg?v=1" width="100%" alt="AI Code Review Agent"/>
+    <img src="assets/card-aicodereview.svg?v=2" width="100%" alt="AI Code Review Agent"/>
   </a>
-  <br/>
-  <a href="https://ai-code-review-agent-sjaeqjk9hrsikosd36hyo3.streamlit.app/" target="_blank"><kbd>🔗 Run Live Agent</kbd></a> ·
-  <a href="https://github.com/chathunga2007/AI-Code-Review-Agent" target="_blank"><kbd>⭐ Source Code</kbd></a>
+  <br/><br/>
+  <p>
+    Multi-agent autonomous code reviewer, security auditor &amp; technical documentation generator orchestrated with <b>CrewAI</b>, powered by <b>Google Gemini 2.5 Flash</b>, and deployed on <b>Streamlit</b>.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CrewAI-FF5A5F?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Gemini_2.5-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  </p>
+  <a href="https://ai-code-review-agent-sjaeqjk9hrsikosd36hyo3.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Run_Agent-Streamlit-ec4899?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=070b14"/>
+  </a>
+  <a href="https://github.com/chathunga2007/AI-Code-Review-Agent" target="_blank">
+    <img src="https://img.shields.io/badge/Source_Code-⭐_3_Stars-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
-<td width="50%" align="center" valign="top">
+
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/chathunga2007/CVCraft-CV-Genarator-App" target="_blank">
-    <img src="assets/card-cvcraft.svg?v=1" width="100%" alt="CVCraft Desktop Studio"/>
+    <img src="assets/card-cvcraft.svg?v=2" width="100%" alt="CVCraft Desktop Studio"/>
   </a>
-  <br/>
-  <a href="https://github.com/chathunga2007/CVCraft-CV-Genarator-App" target="_blank"><kbd>✨ Desktop Source (PyQt6)</kbd></a>
+  <br/><br/>
+  <p>
+    High-precision desktop workstation for crafting ATS-optimized resumes featuring <b>9 architectural templates</b>, instant live preview, crisp <b>300 DPI PDF</b> rendering via ReportLab &amp; zero-cloud privacy.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+    <img src="https://img.shields.io/badge/ReportLab-D32F2F?style=flat-square"/>
+    <img src="https://img.shields.io/badge/300_DPI_PDF-00d4ff?style=flat-square"/>
+  </p>
+  <a href="https://github.com/chathunga2007/CVCraft-CV-Genarator-App" target="_blank">
+    <img src="https://img.shields.io/badge/View_Repository-PyQt6_Studio-f59e0b?style=for-the-badge&logo=github&logoColor=white&labelColor=070b14"/>
+  </a>
 </td>
 </tr>
-</table>
 
+</table>
 </div>
 
-<details>
-<summary><b>📐 Peek Under the Hood — Interactive System Architecture Blueprints (6 Flagships)</b></summary>
-<br/>
+### 📐 System Architecture Blueprints (6 Flagships)
 
 ```text
 1) 🎬 NEXURA CINEMAS (Real-Time Distributed Booking + AI Concierge)
@@ -207,11 +289,7 @@
    [PyQt6 Live Editor] ──▶ [9 ATS Layout Engines] ──▶ [ReportLab 300 DPI Vector PDF Renderer]
 ```
 
-</details>
-
-<details>
-<summary><b>🧭 Engineering Decision Log — Why These Stacks? (ADR Highlights)</b></summary>
-<br/>
+### 🧭 Engineering Decision Log — Why These Stacks? (ADR Highlights)
 
 | System | Key Technical Choice | Why It Was Chosen |
 |:---|:---|:---|
@@ -219,8 +297,6 @@
 | **AirBridge** | `FastAPI` + `PySide6` LAN WebSockets | Eliminates cloud latency & upload limits; pairs native Windows tray ergonomics with zero-install mobile web access. |
 | **CBX Stream** | `Fly.io Docker` + `FFmpeg` + `WS Telemetry` | Offloads heavy 4K DASH muxing & MP3 transcoding off serverless timeouts while streaming real-time progress to Vercel UI. |
 | **CVCraft Studio** | `PyQt6` + `ReportLab` (100% Offline) | Guarantees private resume data never leaves the user's machine while outputting crisp print-grade 300 DPI PDFs. |
-
-</details>
 
 <br/>
 
@@ -235,10 +311,10 @@
 
 | App | Core Experience | Stack | Repository |
 |:---|:---|:---|:---:|
-| **📚 PrepTrack** | Academic companion for tracking exams &amp; assignments with live countdowns, interactive checklists &amp; cloud sync | `React Native` `Expo Router` `TypeScript` `NativeWind` `Firestore` | [View Repo](https://github.com/chathunga2007/ITS2127-PrepTrack-Exam-Assignment-Tracker-Mobile-App) |
-| **📈 Cloud Tasks &amp; Finance** | Unified mobile suite merging real-time Firestore task boards, portfolio analytics &amp; live market feeds | `Expo SDK 58` `TypeScript` `Reanimated` `NativeWind` `Firebase` | [View Repo](https://github.com/chathunga2007/ITS2127-Advanced-Mobile-Application-Development-Class-Projects) |
-| **📸 Expo Camera App** | Native-grade camera experience with flash modes, pinch/step zoom, rule-of-thirds grid &amp; gallery saving | `Expo SDK 58` `expo-camera` `expo-media-library` `TypeScript` | [View Repo](https://github.com/chathunga2007/ITS2127-Camera-Mobile-App) |
-| **🧮 Sleek Calculator** | Minimalist dark/light calculator with dynamic expression preview, history tape &amp; BODMAS evaluation engine | `React Native` `Expo SDK 58` `NativeWind` `TypeScript` | [View Repo](https://github.com/chathunga2007/ITS2127-Simple-Calculator-Mobile-App) |
+| **📚 PrepTrack** | Academic companion for tracking exams &amp; assignments with live countdowns, interactive checklists &amp; cloud sync | `React Native` `Expo Router` `TypeScript` `NativeWind` `Firestore` | [View Repo ↗](https://github.com/chathunga2007/ITS2127-PrepTrack-Exam-Assignment-Tracker-Mobile-App) |
+| **📈 Cloud Tasks &amp; Finance** | Unified mobile suite merging real-time Firestore task boards, portfolio analytics &amp; live market feeds | `Expo SDK 58` `TypeScript` `Reanimated` `NativeWind` `Firebase` | [View Repo ↗](https://github.com/chathunga2007/ITS2127-Advanced-Mobile-Application-Development-Class-Projects) |
+| **📸 Expo Camera App** | Native-grade camera experience with flash modes, pinch/step zoom, rule-of-thirds grid &amp; gallery saving | `Expo SDK 58` `expo-camera` `expo-media-library` `TypeScript` | [View Repo ↗](https://github.com/chathunga2007/ITS2127-Camera-Mobile-App) |
+| **🧮 Sleek Calculator** | Minimalist dark/light calculator with dynamic expression preview, history tape &amp; BODMAS evaluation engine | `React Native` `Expo SDK 58` `NativeWind` `TypeScript` | [View Repo ↗](https://github.com/chathunga2007/ITS2127-Simple-Calculator-Mobile-App) |
 
 </div>
 
@@ -269,9 +345,7 @@
 
 <br/>
 
-<details>
-<summary><b>🏛️ Enterprise Java, Microservices &amp; IJSE Engineering Vault (Click to Expand)</b></summary>
-<br/>
+### 🏛️ Enterprise Java, Microservices &amp; IJSE Engineering Vault
 
 - **🧩 Microservices Architecture (`ITS2118`)** — Distributed Spring Cloud system with `api-gateway`, `config-server`, `discovery-server`, `order-service` &amp; `inventory-service` ([Repo](https://github.com/chathunga2007/ITS2118-Microservices-Architecture-Sample-Project))
 - **🛡️ Spring Security JWT &amp; RBAC Baseline (`ITS1114`)** — Production-ready stateless JWT auth &amp; user management ([Backend](https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Backend) · [Frontend](https://github.com/chathunga2007/ITS1114-Spring-Security-Beta-Testing-AAD-Pro-Frontend))
@@ -281,8 +355,6 @@
 - **💬 Multi-Client Socket Chat Suite** — Java Socket Programming &amp; JavaFX desktop chat with file sharing &amp; emojis ([Simple Chat](https://github.com/chathunga2007/Simple-Chat-Application) · [Multi-Client](https://github.com/chathunga2007/ITS1140-Multi-Client-Chat-Application-System))
 - **🐍 Python for Data Science &amp; AI (`ITS2122`)** — Jupyter Notebooks covering Pandas, BeautifulSoup scraping, REST APIs &amp; OOP ([Repo](https://github.com/chathunga2007/ITS2122-Python-For-Data-Science-And-AI-Class-Code))
 - **🎮 Web Technologies Mini-Apps (`ITS1119`)** — Traffic Racer Car Game ([Play](https://chathunga2007.github.io/ITS1119-Web-Technologies-Exercise-12/)), MVC Web POS ([Live](https://chathunga2007.github.io/ITS1119-Web-Technologis-Exercise-07-Web-POS-System/)), Classic Portfolio ([Live](https://chathunga2007.github.io/ITS1119-Web-Technologis-Exercise-05-Portfolio-Website/))
-
-</details>
 
 <br/>
 
@@ -326,56 +398,34 @@
 ## 🛠️ Frosted Tech Arsenal
 
 <p align="center">
-  <img src="assets/tech-arsenal-glass.svg?v=1" width="100%" alt="Frosted Glass Tech Arsenal Matrix"/>
+  <img src="assets/tech-arsenal-glass.svg?v=2" width="100%" alt="Frosted Glass Tech Arsenal Overview"/>
 </p>
 
-<details>
-<summary><b>🧩 Expand Full Tech Badge Index (Languages, Frameworks, AI &amp; Infrastructure)</b></summary>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,ts,js,py,dart,c,cpp,php,scala,react,tailwind,vite,flutter,qt&theme=dark&perline=14" alt="Languages, Frontend & Mobile Stack"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,nodejs,express,mysql,mongodb,firebase,supabase,docker,postman,figma,linux,git&theme=dark&perline=14" alt="Backend, Databases & Cloud Stack"/>
+</div>
+
 <br/>
 
 <div align="center">
+<h3>🧩 Ecosystem, AI Agents &amp; Desktop Tooling</h3>
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Expo_SDK_58-000020?style=for-the-badge&logo=expo&logoColor=white"/>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CrewAI-FF5A5F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Groq_LLaMA-F55036?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyQt6_/_PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Fly.io-24175B?style=for-the-badge"/>
 </p>
 </div>
-
-</details>
 
 <br/>
 
@@ -452,14 +502,14 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=chathunga2007&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e293b&border_radius=14&bg_color=070b14&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&ring_color=38bdf8" width="49%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=chathunga2007&layout=compact&theme=tokyonight&hide_border=false&border_color=1e293b&border_radius=14&bg_color=070b14&title_color=38bdf8&text_color=cbd5e1" width="41%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=chathunga2007&show_icons=true&theme=github_dark&hide_border=false&border_color=30363d&border_radius=12&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff&text_color=e6edf3&ring_color=3fb950" width="54%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=chathunga2007&layout=compact&langs_count=6&theme=github_dark&hide_border=false&border_color=30363d&border_radius=12&bg_color=0d1117&title_color=3fb950&text_color=e6edf3" width="40%" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chathunga2007&theme=tokyonight&hide_border=false&border=1e293b&border_radius=14&background=070b14&stroke=1e293b&ring=38bdf8&fire=a855f7&currStreakLabel=38bdf8&sideLabels=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=64748b" width="70%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chathunga2007&theme=github-dark-blue&hide_border=false&border=30363d&border_radius=12&background=0d1117&stroke=30363d&ring=3fb950&fire=f59e0b&currStreakLabel=3fb950&sideLabels=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" width="72%" alt="GitHub Streak"/>
 </div>
 
 <br/>
@@ -471,7 +521,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chathunga2007/chathunga2007/main/github-metrics.svg" alt="GitHub Metrics" />
+  <img src="github-metrics.svg?v=3" width="68%" alt="GitHub Metrics — 3D Isometric Contributions &amp; Streaks"/>
 </p>
 
 <br/>
@@ -500,7 +550,7 @@
 ## 🌐 Let's Connect
 
 <p align="center">
-  <img src="assets/connect-glass.svg?v=1" width="100%" alt="Developer Manifesto & Vibe"/>
+  <img src="assets/connect-glass.svg?v=2" width="100%" alt="Developer Manifesto & Vibe"/>
 </p>
 
 <div align="center">
@@ -531,7 +581,7 @@
 <br/>
 
 <p align="center">
-  <img src="assets/footer-banner.svg?v=3" width="100%" alt="Thanks for visiting Chathunga's GitHub Universe"/>
+  <img src="assets/footer-banner.svg?v=4" width="100%" alt="Thanks for visiting Chathunga's GitHub Universe"/>
 </p>
 
 <div align="center">
