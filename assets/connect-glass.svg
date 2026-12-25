@@ -45,33 +45,33 @@
     <line x1="28" y1="9" x2="932" y2="9" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
 
     <text x="480" y="38" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="700" class="s">
-      💡 "First, solve the problem. Then, write the code." — <tspan fill="#38bdf8">John Johnson</tspan>
+      "First, solve the problem. Then, write the code." — <tspan fill="#38bdf8">John Johnson</tspan>
     </text>
 
-    <!-- 5 Frosted Mini-Pills -->
+    <!-- 5 Frosted Mini-Pills with Crisp Vector Accents -->
     <g transform="translate(26, 56)">
       <rect x="0" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
-      <text x="86" y="29" text-anchor="middle" fill="#c084fc" font-size="13" font-weight="700" class="s">🌙 Night Owl</text>
+      <text x="86" y="29" text-anchor="middle" fill="#c084fc" font-size="13.5" font-weight="700" class="s">Night Owl</text>
       <text x="86" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Best code after</text>
       <text x="86" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">midnight</text>
 
       <rect x="184" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
-      <text x="270" y="29" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700" class="s">☕ Fuel</text>
+      <text x="270" y="29" text-anchor="middle" fill="#fbbf24" font-size="13.5" font-weight="700" class="s">Caffeine &amp; Git</text>
       <text x="270" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Coffee, curiosity</text>
       <text x="270" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">&amp; clean commits</text>
 
       <rect x="368" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
-      <text x="454" y="29" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="700" class="s">🎯 Focus</text>
+      <text x="454" y="29" text-anchor="middle" fill="#38bdf8" font-size="13.5" font-weight="700" class="s">Execution Focus</text>
       <text x="454" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Ship production</text>
       <text x="454" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">real-world apps</text>
 
       <rect x="552" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
-      <text x="638" y="29" text-anchor="middle" fill="#f472b6" font-size="13" font-weight="700" class="s">🎮 Off-Clock</text>
+      <text x="638" y="29" text-anchor="middle" fill="#f472b6" font-size="13.5" font-weight="700" class="s">Off-Clock</text>
       <text x="638" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">YouTube, tech</text>
       <text x="638" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">writing &amp; gaming</text>
 
       <rect x="736" y="0" width="172" height="82" rx="12" fill="url(#cPill)" stroke="#ffffff" stroke-opacity="0.18"/>
-      <text x="822" y="29" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700" class="s">🌏 Vision</text>
+      <text x="822" y="29" text-anchor="middle" fill="#4ade80" font-size="13.5" font-weight="700" class="s">Long-Term Vision</text>
       <text x="822" y="50" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">Build impactful</text>
       <text x="822" y="66" text-anchor="middle" fill="#cbd5e1" font-size="11" class="s">global software</text>
     </g>
