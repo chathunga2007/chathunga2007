@@ -28,7 +28,38 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_details: percentage
-          plugin_lines: no
+          plugin_languages: no
+
+      - name: Checkout generated metrics
+        uses: actions/checkout@v4
+
+      - name: Apply Carbon-Emerald Console Theme
+        run: |
+          python3 - << 'EOF'
+          import re
+          with open("github-metrics.svg", "r", encoding="utf-8") as f:
+              c = f.read()
+          m = re.search(r'height="(\d+)"', c)
+          h = (int(m.group(1)) if m else 267) + 28
+          c = re.sub(r'width="480" height="\d+"', f'width="480" height="{h}" viewBox="0 0 480 {h}"', c, count=1)
+          defs = f'<defs><clipPath id="gmClip"><rect width="480" height="{h}" rx="12"/></clipPath></defs>'
+          c = re.sub(r'<defs>\s*<style/>\s*</defs>', defs, c, count=1)
+          c = c.replace('color:#777', 'color:#e6edf3')
+          c = c.replace('color:#0366d6', 'color:#3fb950')
+          c = c.replace('fill:#959da5', 'fill:#58a6ff')
+          c = re.sub(r'(\.avatar\{[^\}]+\})', r'\1.items-wrapper{padding:10px 14px;box-sizing:border-box}', c, count=1)
+          for old, new in [('#ebedf0', '#161b22'), ('#9be9a8', '#0e4429'), ('#40c463', '#006d32'), ('#30a14e', '#26a641'), ('#216e39', '#39d353')]:
+              c = c.replace(old, new)
+          bg = f'<g clip-path="url(#gmClip)"><rect x="0.5" y="0.5" width="479" height="{h-1}" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/></g><foreignObject'
+          c = c.replace('<foreignObject', bg, 1)
+          with open("github-metrics.svg", "w", encoding="utf-8") as f:
+              f.write(c)
+          EOF
+
+      - name: Commit styled metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg
+          git commit -m "Style github-metrics.svg - [Skip GitHub Action]" || exit 0
+          git push
