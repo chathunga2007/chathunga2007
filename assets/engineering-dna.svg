@@ -1,16 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 235" width="100%" height="235">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%" height="250">
   <defs>
     <linearGradient id="dnaBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="100%" stop-color="#0d1323"/>
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0a1022"/>
     </linearGradient>
-    <linearGradient id="dnaBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.6"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.6"/>
+    <radialGradient id="dnaOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dnaOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dnaGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
+    <linearGradient id="dnaCardGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="dnaBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="dnaSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dnaBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
     <clipPath id="dnaClip">
-      <rect width="960" height="235" rx="16"/>
+      <rect width="960" height="250" rx="18"/>
     </clipPath>
   </defs>
 
@@ -19,13 +43,14 @@
     .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .grow {
       transform-origin: left center;
-      animation: barGrow 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: barGrow 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     .pulseLine {
       stroke-dasharray: 220;
       stroke-dashoffset: 220;
       animation: trace 3.5s linear infinite;
     }
+    .sheen { animation: sweep 9s ease-in-out infinite; }
     @keyframes barGrow {
       from { transform: scaleX(0); }
       to { transform: scaleX(1); }
@@ -34,72 +59,86 @@
       0% { stroke-dashoffset: 220; }
       100% { stroke-dashoffset: -220; }
     }
+    @keyframes sweep {
+      0% { transform: translateX(-1000px); }
+      40%, 100% { transform: translateX(1050px); }
+    }
   </style>
 
   <g clip-path="url(#dnaClip)">
-    <rect width="960" height="235" fill="url(#dnaBg)"/>
+    <rect width="960" height="250" fill="url(#dnaBg)"/>
+
+    <!-- Ambient Blurred Aurora -->
+    <g filter="url(#dnaBlur)">
+      <circle cx="180" cy="110" r="170" fill="url(#dnaOrb1)"/>
+      <circle cx="770" cy="145" r="190" fill="url(#dnaOrb2)"/>
+    </g>
+
+    <!-- Frosted Glass Outer Shell -->
+    <rect x="8" y="8" width="944" height="234" rx="16" fill="url(#dnaGlass)" stroke="url(#dnaBorder)" stroke-width="1.3"/>
+    <line x1="28" y1="9" x2="932" y2="9" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
 
     <!-- Header -->
-    <text x="28" y="38" fill="#00d4ff" font-size="14" font-weight="700" class="m">⚡ ENGINEERING TELEMETRY // VERIFIED ACROSS 68 PUBLIC REPOSITORIES</text>
-    <path class="pulseLine" d="M 755 34 L 815 34 L 826 22 L 838 44 L 850 28 L 860 34 L 932 34" fill="none" stroke="#00d4ff" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="30" y="42" fill="#38bdf8" font-size="14" font-weight="700" class="m">⚡ ENGINEERING TELEMETRY // VERIFIED ACROSS 68 PUBLIC REPOSITORIES</text>
+    <path class="pulseLine" d="M 750 38 L 810 38 L 822 25 L 834 49 L 846 31 L 856 38 L 926 38" fill="none" stroke="#00d4ff" stroke-width="2.2" stroke-linecap="round"/>
 
-    <!-- Left Section: Language Distribution by Repo Count (64 language-tagged repos) -->
-    <text x="28" y="70" fill="#cbd5e1" font-size="12.5" class="m">PRIMARY REPOSITORY LANGUAGES (64 TAGGED REPOS)</text>
+    <!-- Left Section: Language Distribution -->
+    <text x="30" y="76" fill="#cbd5e1" font-size="12" class="m">PRIMARY REPOSITORY LANGUAGES (64 TAGGED REPOS)</text>
 
-    <!-- Multi-segment bar (total width 496px) -->
-    <rect x="28" y="82" width="496" height="16" rx="8" fill="#1e293b"/>
+    <!-- Frosted Bar Well -->
+    <rect x="30" y="88" width="494" height="16" rx="8" fill="#0f172a" fill-opacity="0.7" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
     <g class="grow">
-      <!-- Java 24/64 = 186px -->
-      <rect x="28" y="82" width="186" height="16" rx="8" fill="#f97316"/>
-      <!-- TypeScript 12/64 = 93px -->
-      <rect x="210" y="82" width="97" height="16" fill="#3178c6"/>
-      <!-- JavaScript 11/64 = 85px -->
-      <rect x="307" y="82" width="85" height="16" fill="#facc15"/>
-      <!-- HTML/CSS 11/64 = 85px -->
-      <rect x="392" y="82" width="85" height="16" fill="#06b6d4"/>
-      <!-- Python/Jupyter 6/64 = 47px -->
-      <rect x="477" y="82" width="47" height="16" rx="8" fill="#22c55e"/>
+      <rect x="30" y="88" width="185" height="16" rx="8" fill="#f97316"/>
+      <rect x="211" y="88" width="96" height="16" fill="#3178c6"/>
+      <rect x="307" y="88" width="85" height="16" fill="#facc15"/>
+      <rect x="392" y="88" width="85" height="16" fill="#06b6d4"/>
+      <rect x="477" y="88" width="47" height="16" rx="8" fill="#22c55e"/>
     </g>
 
     <!-- Legend Row 1 -->
-    <circle cx="36" cy="126" r="5" fill="#f97316"/>
-    <text x="48" y="131" fill="#f1f5f9" font-size="13" class="m">Java <tspan fill="#94a3b8">(24 · 37.5%)</tspan></text>
+    <circle cx="38" cy="132" r="5" fill="#f97316"/>
+    <text x="50" y="137" fill="#f1f5f9" font-size="13" class="m">Java <tspan fill="#94a3b8">(24 · 37.5%)</tspan></text>
 
-    <circle cx="212" cy="126" r="5" fill="#3178c6"/>
-    <text x="224" y="131" fill="#f1f5f9" font-size="13" class="m">TS <tspan fill="#94a3b8">(12 · 18.8%)</tspan></text>
+    <circle cx="212" cy="132" r="5" fill="#3178c6"/>
+    <text x="224" y="137" fill="#f1f5f9" font-size="13" class="m">TS <tspan fill="#94a3b8">(12 · 18.8%)</tspan></text>
 
-    <circle cx="368" cy="126" r="5" fill="#facc15"/>
-    <text x="380" y="131" fill="#f1f5f9" font-size="13" class="m">JS <tspan fill="#94a3b8">(11 · 17.2%)</tspan></text>
+    <circle cx="368" cy="132" r="5" fill="#facc15"/>
+    <text x="380" y="137" fill="#f1f5f9" font-size="13" class="m">JS <tspan fill="#94a3b8">(11 · 17.2%)</tspan></text>
 
     <!-- Legend Row 2 -->
-    <circle cx="36" cy="156" r="5" fill="#06b6d4"/>
-    <text x="48" y="161" fill="#f1f5f9" font-size="13" class="m">HTML &amp; CSS <tspan fill="#94a3b8">(11 · 17.2%)</tspan></text>
+    <circle cx="38" cy="162" r="5" fill="#06b6d4"/>
+    <text x="50" y="167" fill="#f1f5f9" font-size="13" class="m">HTML &amp; CSS <tspan fill="#94a3b8">(11 · 17.2%)</tspan></text>
 
-    <circle cx="256" cy="156" r="5" fill="#22c55e"/>
-    <text x="268" y="161" fill="#f1f5f9" font-size="13" class="m">Python &amp; Jupyter <tspan fill="#94a3b8">(6 · 9.4%)</tspan></text>
+    <circle cx="256" cy="162" r="5" fill="#22c55e"/>
+    <text x="268" y="167" fill="#f1f5f9" font-size="13" class="m">Python &amp; Jupyter <tspan fill="#94a3b8">(6 · 9.4%)</tspan></text>
 
-    <!-- Domain Highlights Strip -->
-    <text x="28" y="198" fill="#94a3b8" font-size="12.5" class="m">STACK: <tspan fill="#38bdf8">Spring Boot &amp; Microservices</tspan> · <tspan fill="#c084fc">React &amp; Expo</tspan> · <tspan fill="#4ade80">FastAPI &amp; AI</tspan></text>
+    <!-- Domain Highlights Glass Strip -->
+    <rect x="30" y="185" width="494" height="36" rx="10" fill="url(#dnaCardGlass)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="44" y="208" fill="#94a3b8" font-size="12" class="m">CORE: <tspan fill="#38bdf8">Spring Boot &amp; Cloud</tspan> · <tspan fill="#c084fc">React &amp; Expo</tspan> · <tspan fill="#4ade80">FastAPI &amp; AI</tspan></text>
 
-    <!-- Right Section: 4 Stat Cards -->
-    <g transform="translate(550, 62)">
-      <rect x="0" y="0" width="184" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
-      <text x="16" y="30" fill="#00d4ff" font-size="25" font-weight="800" class="s">68+</text>
-      <text x="16" y="52" fill="#cbd5e1" font-size="12" class="m">PUBLIC REPOS</text>
+    <!-- Right Section: 4 Frosted Glass Stat Cards -->
+    <g transform="translate(546, 66)">
+      <rect x="0" y="0" width="186" height="72" rx="12" fill="url(#dnaCardGlass)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <line x1="12" y1="1" x2="174" y2="1" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="16" y="32" fill="#38bdf8" font-size="25" font-weight="800" class="s">68+</text>
+      <text x="16" y="54" fill="#cbd5e1" font-size="11.5" class="m">PUBLIC REPOS</text>
 
-      <rect x="198" y="0" width="184" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
-      <text x="214" y="30" fill="#facc15" font-size="25" font-weight="800" class="s">138+</text>
-      <text x="214" y="52" fill="#cbd5e1" font-size="12" class="m">GITHUB STARS</text>
+      <rect x="200" y="0" width="186" height="72" rx="12" fill="url(#dnaCardGlass)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <line x1="212" y1="1" x2="374" y2="1" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="216" y="32" fill="#facc15" font-size="25" font-weight="800" class="s">138+</text>
+      <text x="216" y="54" fill="#cbd5e1" font-size="11.5" class="m">GITHUB STARS</text>
 
-      <rect x="0" y="82" width="184" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
-      <text x="16" y="112" fill="#c084fc" font-size="25" font-weight="800" class="s">8+ Live</text>
-      <text x="16" y="134" fill="#cbd5e1" font-size="12" class="m">DEPLOYED APPS</text>
+      <rect x="0" y="84" width="186" height="72" rx="12" fill="url(#dnaCardGlass)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <line x1="12" y1="85" x2="174" y2="85" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="16" y="116" fill="#c084fc" font-size="25" font-weight="800" class="s">8+ Live</text>
+      <text x="16" y="138" fill="#cbd5e1" font-size="11.5" class="m">DEPLOYED APPS</text>
 
-      <rect x="198" y="82" width="184" height="68" rx="10" fill="#111827" stroke="#1e293b"/>
-      <text x="214" y="112" fill="#4ade80" font-size="25" font-weight="800" class="s">5 Badges</text>
-      <text x="214" y="134" fill="#cbd5e1" font-size="12" class="m">ACHIEVEMENTS</text>
+      <rect x="200" y="84" width="186" height="72" rx="12" fill="url(#dnaCardGlass)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <line x1="212" y1="85" x2="374" y2="85" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="216" y="116" fill="#4ade80" font-size="25" font-weight="800" class="s">5 Badges</text>
+      <text x="216" y="138" fill="#cbd5e1" font-size="11.5" class="m">ACHIEVEMENTS</text>
     </g>
 
-    <rect x="1" y="1" width="958" height="233" rx="15" fill="none" stroke="url(#dnaBorder)" stroke-width="1.6"/>
+    <polygon class="sheen" points="-120,0 60,0 -160,250 -340,250" fill="url(#dnaSheen)"/>
   </g>
 </svg>
