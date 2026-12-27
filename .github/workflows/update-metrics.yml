@@ -15,12 +15,17 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ github.token }}
           user: chathunga2007
           filename: github-metrics.svg
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          output_action: none
 
           config_display: large header
           config_animations: yes
@@ -34,13 +39,10 @@ jobs:
 
           plugin_languages: no
 
-      - name: Checkout generated metrics
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
       - name: Apply Carbon-Emerald Console Theme
         run: |
+          sudo mv /metrics_renders/github-metrics.svg github-metrics.svg
+          sudo chown "$(id -u):$(id -g)" github-metrics.svg
           python3 - << 'EOF'
           import re
           with open("github-metrics.svg", "r", encoding="utf-8") as f:
