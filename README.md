@@ -3,7 +3,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-  <img src="assets/hero-banner.svg?v=4" alt="Chathunga Bimsara — Full-Stack Engineer, Mobile & Desktop Architect, AI Builder" width="100%"/>
+  <img src="assets/hero-banner.svg?v=5" alt="Chathunga Bimsara — Full-Stack Engineer, Mobile & Desktop Architect, AI Builder" width="100%"/>
 </p>
 
 <div align="center">
